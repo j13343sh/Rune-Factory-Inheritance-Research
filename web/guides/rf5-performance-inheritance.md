@@ -97,7 +97,7 @@ permalink: /guides/rf5-performance-inheritance.html
 
 同じ名前の装備を同じ順番で使用しても、内部状態が違えば候補構成が変わる可能性があります。
 
-以下は、筆者が確認したRF5のもこもこのマフラーの事例です。
+以下は、RF5で確認したもこもこのマフラーの例です。
 
 {% include rf/cushion-muffler-comparison.html %}
 

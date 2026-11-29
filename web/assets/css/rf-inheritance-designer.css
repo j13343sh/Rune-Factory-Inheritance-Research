@@ -1,0 +1,51 @@
+:where(.rf-inheritance-designer) .designer{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:1rem;align-items:start}
+:where(.rf-inheritance-designer) .designer .rf-diagnosis-box{margin:0;min-width:0}
+:where(.rf-inheritance-designer) .designer h2{margin-top:0;font-size:1.25rem}
+:where(.rf-inheritance-designer) .controls,:where(.rf-inheritance-designer) .actions{display:flex;align-items:end;flex-wrap:wrap;gap:.5rem}
+:where(.rf-inheritance-designer) .controls label{display:grid;flex:1;gap:.2rem;min-width:5.4rem;font-size:.9rem;font-weight:650}
+:where(.rf-inheritance-designer) .controls select,:where(.rf-inheritance-designer) .designer input,:where(.rf-inheritance-designer) .designer select{min-height:44px;max-width:100%;font:inherit}
+:where(.rf-inheritance-designer) #weapon-controls:not(:empty),:where(.rf-inheritance-designer) #notice:not(:empty),:where(.rf-inheritance-designer) #goals:not(:empty){margin-top:.75rem}
+:where(.rf-inheritance-designer) .tray,:where(.rf-inheritance-designer) .seats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem;margin:.8rem 0}
+:where(.rf-inheritance-designer) .tray button{display:block;padding:.45rem;min-height:4.2rem;text-align:start;overflow-wrap:anywhere;background:var(--white);border-color:var(--rule);color:var(--ink)}
+:where(.rf-inheritance-designer) .tray button.required{background:var(--soft)}
+:where(.rf-inheritance-designer) .tray button[aria-pressed=true]{outline:2px solid var(--forest);background:var(--soft)}
+:where(.rf-inheritance-designer) .tray small{display:block;color:var(--muted);font-weight:400}
+:where(.rf-inheritance-designer) #editor:not(:empty){padding:.7rem;background:var(--white);border:1px solid var(--rule);border-radius:4px;margin-bottom:.7rem}
+:where(.rf-inheritance-designer) #editor p,:where(.rf-inheritance-designer) .prediction p{margin:.25rem 0 .55rem}
+:where(.rf-inheritance-designer) #editor input{width:100%}
+:where(.rf-inheritance-designer) #editor label{display:block}
+:where(.rf-inheritance-designer) .designer .pill{min-height:44px}
+:where(.rf-inheritance-designer) .candidate-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr));gap:.4rem;padding:0;list-style:none}
+:where(.rf-inheritance-designer) .candidate-list li,:where(.rf-inheritance-designer) .seats span{border:1px solid var(--rule);border-radius:4px;background:var(--white);padding:.35rem .5rem}
+:where(.rf-inheritance-designer) .candidate-list small,:where(.rf-inheritance-designer) .subtle{color:var(--muted)}
+:where(.rf-inheritance-designer) .candidate-list small{display:block;font-size:.78rem}
+:where(.rf-inheritance-designer) .candidate-list .implicit{background:var(--warm)}
+:where(.rf-inheritance-designer) .retained-list{margin:.35rem 0 .8rem;padding-inline-start:1.35rem;overflow-wrap:anywhere}
+:where(.rf-inheritance-designer) .seats span{overflow-wrap:anywhere;text-align:center;color:var(--forest);font-weight:700}
+:where(.rf-inheritance-designer) .metric{font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.3;color:var(--forest);font-weight:750}
+:where(.rf-inheritance-designer) .alert{color:var(--error);background:var(--warm);padding:.35rem .55rem;border-inline-start:3px solid var(--error)}
+:where(.rf-inheritance-designer) .fact{display:grid;grid-template-columns:max-content 1fr;gap:.2rem .65rem;margin:.45rem 0}
+:where(.rf-inheritance-designer) .fact dt{font-weight:650}:where(.rf-inheritance-designer) .fact dd{margin:0}
+:where(.rf-inheritance-designer) [hidden]{display:none!important}
+@media(max-width:760px){:where(.rf-inheritance-designer) .designer{grid-template-columns:1fr;gap:.75rem}:where(.rf-inheritance-designer) .designer .rf-diagnosis-box{padding:.7rem}:where(.rf-inheritance-designer) .tray button{min-height:3.5rem}:where(.rf-inheritance-designer) .controls label{font-size:.78rem}:where(.rf-inheritance-designer) .candidate-list{margin:.45rem 0}}
+
+:where(.rf-inheritance-designer) .result-jump{display:none}
+:where(.rf-inheritance-designer) .designer select,:where(.rf-inheritance-designer) .designer input:not([type=checkbox]){padding:.35rem .55rem;border:1px solid currentColor;border-radius:4px;background:var(--white);color:var(--ink)}
+:where(.rf-inheritance-designer) #editor .internal-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem;margin-top:.45rem}
+:where(.rf-inheritance-designer) #editor .internal-fields select{display:block;width:100%;font-size:.9rem}
+@media(max-width:760px){:where(.rf-inheritance-designer) .result-jump{display:block;margin:0 0 .55rem;font-weight:650}}
+
+:where(.rf-inheritance-designer) .crafted-name{display:grid;gap:.2rem;margin:0 0 .7rem;font-size:.9rem;font-weight:650}
+:where(.rf-inheritance-designer) .crafted-name input,:where(.rf-inheritance-designer) #material-names input{box-sizing:border-box;width:100%;min-width:0}
+:where(.rf-inheritance-designer) #material-names{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:.5rem 0}
+:where(.rf-inheritance-designer) #material-names label{min-width:0}
+:where(.rf-inheritance-designer) .fact dd{overflow-wrap:anywhere}
+
+/* Prevent a long material name from widening the goal controls on mobile. */
+:where(.rf-inheritance-designer) .controls label {
+  grid-template-columns: minmax(0, 1fr);
+}
+:where(.rf-inheritance-designer) .controls select {
+  min-width: 0;
+  width: 100%;
+}

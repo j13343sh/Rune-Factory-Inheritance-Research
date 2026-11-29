@@ -5,6 +5,7 @@
   title: 候補数モデル計算ツール
   section: research
   related:
+  - inheritance-designer
   - rf5-recommended-accessories
   - shop-inventory-calculator
   - rf5-4000-trials
@@ -231,6 +232,7 @@
   title: 装備継承・アレンジの基礎知識｜RF4SP・RF5
   section: practice
   related:
+  - inheritance-designer
   - rf5-special-effect-inheritance
   - rf5-recommended-shoes
   - rf5-recommended-accessories
@@ -358,6 +360,7 @@
   title: クッション・ダミー・シャッフルの使い分け
   section: practice
   related:
+  - inheritance-designer
   - advanced-inheritance-design
   - rf5-performance-inheritance
   - cushion-method
@@ -979,6 +982,7 @@
   title: ルンファク5 ロケットゴーストの作り方
   section: practice
   related:
+  - inheritance-designer
   - rf5-recommended-shoes
   - dummy-method
   - rf5-recommended-accessories
@@ -1364,6 +1368,7 @@
   title: 装備継承・製法診断ツール｜ルンファク4SP・5
   section: practice
   related:
+  - inheritance-designer
   - equipment-inheritance-guide
   - inheritance-basics
   - method-comparison
@@ -1456,3 +1461,30 @@
     level: モデル
   public: false
   tool: true
+- slug: inheritance-designer
+  reading_order: 110
+  reading_group: design
+  title: 装備継承シミュレーター
+  section: practice
+  related:
+  - equipment-inheritance-guide
+  - inheritance-diagnosis
+  - method-comparison
+  - candidate-count-calculator
+  - rf5-rocket-ghost
+  works:
+  - RF4SP
+  - RF5
+  status: candidate
+  summary: 製作台で継承候補を確認し、3枠の競合と完成時の順序を調べられます。
+  scope: RF4SPは候補と競合を表示。RF5の理論値は対応するメッシライト継承条件に限ります。
+  outline:
+  - id: simulate
+    title: 製作台で試す
+    level: L2 条件・実践
+  - id: scope
+    title: 判定の適用範囲
+    level: L4 根拠・限界
+  public: true
+  tool: true
+  category: equipment

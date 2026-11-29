@@ -1432,3 +1432,27 @@
     level: L2 条件・実践
   public: true
   category: research
+- slug: crafting-effort-calculator
+  reading_order: 181
+  research_group: models
+  reading_group: research
+  title: 装備製作負荷シミュレーター
+  section: research
+  related:
+  - candidate-count-calculator
+  - inheritance-diagnosis
+  works:
+  - RF4SP
+  - RF5
+  status: candidate
+  summary: 成功率に準備・成功・失敗の作業時間を加え、2つの製法を比較できます。
+  scope: 成功率は手入力。独立試行・成功率一定・初期準備1回のモデルです。
+  outline:
+  - id: 2つの製法を比べる
+    title: 2つの製法を比べる
+    level: 操作
+  - id: 計算式と適用条件
+    title: 計算式と適用条件
+    level: モデル
+  public: true
+  tool: true

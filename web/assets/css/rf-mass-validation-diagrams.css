@@ -173,6 +173,25 @@
 }
 .mv-diagram [data-mv-state="success"] { background: #daf2df !important; }
 .mv-diagram [data-mv-state="failure"] { background: #f8dfd9 !important; }
+[data-mv-demo] .mv-inventory [data-mv-state="success"] {
+  border-color: #21743a;
+  color: #14532d;
+}
+[data-mv-demo] .mv-inventory [data-mv-state="failure"] {
+  border-color: #a52020;
+  color: #861919;
+}
+[data-mv-demo] .mv-inventory :is([data-mv-state="success"], [data-mv-state="failure"]) {
+  box-shadow: inset 0 0 0 1px currentColor;
+}
+[data-mv-demo] .mv-inventory [data-mv-state="success"]::after {
+  display: block;
+  content: "✓" / "";
+}
+[data-mv-demo] .mv-inventory [data-mv-state="failure"]::after {
+  display: block;
+  content: "×" / "";
+}
 .mv-summary { display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
 .mv-diagram [data-mv-reset] {
   margin-top: .6rem;

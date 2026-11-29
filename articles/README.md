@@ -12,7 +12,7 @@ Choose the branch that matches your interests.
 
 ## Research Updates and Historical Materials
 
-The [Research Website](https://j13343sh.github.io/Rune-Factory-Inheritance-Research/) provides the latest public explanations, practical guides, and research updates.
+Start with the [English equipment guide](https://j13343sh.github.io/Rune-Factory-Inheritance-Research/en/) for practical advice and a summary of the research. The [Japanese research website](https://j13343sh.github.io/Rune-Factory-Inheritance-Research/) has the full guides, experiments, and tools.
 
 Earlier PDF documents and archived research materials are preserved as historical references. Some terminology, hypotheses, and interpretations may differ from the current research framework. Original observation data are retained as research records.
 

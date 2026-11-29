@@ -13,6 +13,9 @@ explore:
   url: /guides/
 - title: サイトマップ
   url: /site-map.html
+- title: English
+  url: /en/
+  lang: en
 
 reading_groups:
 - id: intro

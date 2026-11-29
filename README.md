@@ -1,8 +1,8 @@
 # Rune Factory Inheritance Research
 
-**研究サイト / Research Website:** [ルーンファクトリーの装備継承・アレンジ研究｜RF4SP・RF5](https://j13343sh.github.io/Rune-Factory-Inheritance-Research/)
+**Research Website / 研究サイト:** [English equipment guide](https://j13343sh.github.io/Rune-Factory-Inheritance-Research/en/) · [日本語版](https://j13343sh.github.io/Rune-Factory-Inheritance-Research/)
 
-攻略・製作例・実機検証を探す方は、まず[研究サイト](https://j13343sh.github.io/Rune-Factory-Inheritance-Research/)をご覧ください。GitHubには、英語の研究記事、数理モデル、観測記録、PDFなどの資料をまとめています。
+攻略・製作例・実機検証を探す方は、上記の日本語版をご覧ください。GitHubには、英語の研究記事、数理モデル、観測記録、PDFなどの資料をまとめています。
 
 [日本語](#日本語) | [English](#english)
 
@@ -304,8 +304,6 @@ Source files for the public research website, including Jekyll layouts, guides, 
 The website implementation is maintained separately from the original research materials.
 
 The website is built and deployed automatically through GitHub Actions, preserving existing public URLs without duplicating the research archive.
-
-- [Public Research Website](https://j13343sh.github.io/Rune-Factory-Inheritance-Research/)
 
 ---
 

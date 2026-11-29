@@ -18,8 +18,8 @@
 <meta name="description" content="{{ seo_description | escape }}">
 <link rel="canonical" href="{{ seo_url | escape }}">
 <meta property="og:type" content="{{ page.og_type | default: seo_type | escape }}">
-<meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:locale" content="{{ page.og_locale | default: 'ja_JP' | escape }}">
+<meta property="og:site_name" content="{{ page.og_site_name | default: site.title | escape }}">
 <meta property="og:title" content="{{ seo_document_title | escape }}">
 <meta property="og:description" content="{{ seo_description | escape }}">
 <meta property="og:url" content="{{ seo_url | escape }}">
@@ -38,7 +38,7 @@
       "name": {{ seo_title | jsonify | replace: '<', '\u003c' }},
       "description": {{ seo_description | jsonify | replace: '<', '\u003c' }},
       "url": {{ seo_url | jsonify | replace: '<', '\u003c' }},
-      "inLanguage": "ja"
+      "inLanguage": {{ page.seo_language | default: 'ja' | jsonify }}
     }
   </script>
 {% endif %}

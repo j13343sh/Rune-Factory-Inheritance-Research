@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="{{ page.lang | escape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {% include rf/seo-head.html %}
+  <link rel="stylesheet" href="{{ '/assets/css/rf-guides.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="masthead">
+      <a class="brand" href="{{ '/en/' | relative_url }}"><span class="brand-mark" aria-hidden="true">RF</span><span>Equipment Inheritance Research</span></a>
+      <nav aria-label="Language"><a href="{{ '/' | relative_url }}" lang="ja">日本語サイト</a></nav>
+    </div>
+  </header>
+  <main id="main" class="root-shell">
+    <article class="research-body">
+      <h1>{{ page.title | escape }}</h1>
+      {{ content }}
+    </article>
+  </main>
+</body>
+</html>

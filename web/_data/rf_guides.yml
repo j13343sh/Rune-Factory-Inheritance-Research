@@ -1454,5 +1454,5 @@
   - id: 計算式と適用条件
     title: 計算式と適用条件
     level: モデル
-  public: true
+  public: false
   tool: true

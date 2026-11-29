@@ -1,6 +1,7 @@
 ---
 layout: rf-guide
 slug: crafting-effort-calculator
+noindex: true
 title: 装備製作負荷シミュレーター
 kind: 計算ツール
 lang: ja

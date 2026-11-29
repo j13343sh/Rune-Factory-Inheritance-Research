@@ -19,7 +19,7 @@ You can craft gear with the look you want and carry over the stats or effects yo
 
 A recipe uses up to six material slots, including its required ingredients. The finished item can hold up to three arrangement entries. Count the free recipe slots before you start. If the pieces you want cannot all fit, consider an intermediate item that already carries some of those effects.
 
-Check stats and arrangement separately. Stats tell you what performance the finished item inherited. Appraisal helps you see which materials or pieces of equipment survived in the arrangement. Ask Barrett in RF4SP or Martin in RF5. For an effect such as movement speed, try wearing the finished item as well. An item’s appearance does not tell you whether its special effect is active.
+Check stats and arrangement separately. Stats tell you what performance the finished item inherited. Appraisal helps you see which materials or pieces of equipment survived in the arrangement. Ask Barrett in RF4SP, or either Martin or Darroch in RF5. For an effect such as movement speed, try wearing the finished item as well. An item’s appearance does not tell you whether its special effect is active.
 
 Upgrade the final item after crafting and checking inheritance. In RF5, upgrades on an intermediate item do not carry forward through ordinary performance inheritance. Adding a pair of shoes or an accessory as an upgrade to an already finished item does not transfer its equipment-specific special effect.
 

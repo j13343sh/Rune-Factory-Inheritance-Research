@@ -1,0 +1,30 @@
+{% assign friendship_slugs = 'triple-gift,friendship-rf4sp,friendship-rf5' | split: ',' %}
+{% for slug in friendship_slugs %}
+  {% assign guide = site.data.rf_guides | where: 'slug', slug | first %}
+  {% capture visible %}{% include rf/guide-visible.html item=guide %}{% endcapture %}
+  {% if visible == 'true' %}
+    {% assign guide_url = '/guides/' | append: slug | append: '.html' %}
+    {% assign guide_page = site.pages | where: 'url', guide_url | first %}
+    {% case slug %}
+      {% when 'triple-gift' %}
+        {% assign heading = 'RF4SP・RF5共通の攻略テクニック' %}
+        {% assign summary = '大好物・好物・普通を1回ずつ。1日に3回好感度を上げる贈り物の使い分けを解説。' %}
+      {% when 'friendship-rf4sp' %}
+        {% assign heading = 'RF4SPの住民別好感度攻略' %}
+        {% assign summary = '21住民のプレゼント早見表と、材料費や料理の手間を抑える毎日の好感度上げ。' %}
+      {% when 'friendship-rf5' %}
+        {% assign heading = 'RF5の住民別好感度攻略' %}
+        {% assign summary = '住民別プレゼント、一日分の材料数、まとめ料理を活用して毎日の好感度上げを効率化。' %}
+    {% endcase %}
+    <section>
+      <h2>{{ heading }}</h2>
+      <div class="entry-list">
+        <a class="article-entry" href="{{ guide_url | relative_url }}">
+          <strong>{{ guide_page.title | escape }}</strong>
+          <span class="entry-description">{{ summary }}</span>
+          <span class="entry-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+  {% endif %}
+{% endfor %}

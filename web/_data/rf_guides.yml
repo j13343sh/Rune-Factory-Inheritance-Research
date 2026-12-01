@@ -134,7 +134,7 @@
   public: true
   category: equipment
 - slug: friendship-rf4sp
-  title: RF4SP 日課として続ける好感度上げ
+  title: RF4SP 効率的な好感度の上げ方｜住民別プレゼントと毎日の日課
   section: other
   related:
   - shop-inventory-calculator
@@ -145,7 +145,7 @@
   works:
   - RF4SP
   status: candidate
-  summary: 住民別の贈り物と、素材・料理・配布先の対応を日課に活用します。
+  summary: 21住民のプレゼント早見表と、材料費や料理の手間を抑える毎日の好感度上げ。
   scope: 日課用の品とゲーム内の普通判定は別です。名称・分類・例示材料数の要確認点を併記しています。
   outline:
   - id: 全対象住民の早見表
@@ -181,7 +181,7 @@
   public: true
   category: friendship
 - slug: friendship-rf5
-  title: RF5 共有材料で組む好感度上げ
+  title: RF5 効率的な好感度の上げ方｜住民別プレゼントと毎日の日課
   section: other
   related:
   - shop-inventory-calculator
@@ -191,7 +191,7 @@
   works:
   - RF5
   status: candidate
-  summary: 住民別の贈り物と、素材・料理・配布先の対応を日課に活用します。
+  summary: 住民別プレゼント、一日分の材料数、まとめ料理を活用して毎日の好感度上げを効率化。
   scope: 日課用の品とゲーム内の普通判定は別です。名称・分類・例示材料数の要確認点を併記しています。
   outline:
   - id: 住民とギフトを探す
@@ -701,7 +701,7 @@
   public: true
   category: equipment
 - slug: triple-gift
-  title: 普通・好物・大好物を分ける贈り物の日課
+  title: 1日3回のプレゼントで好感度を効率アップ｜大好物・好物・普通
   section: other
   category: friendship
   works:
@@ -713,7 +713,7 @@
   - friendship-rf4sp
   - friendship-rf5
   - crop-display
-  summary: 普通・好物・大好物の3分類を分け、各1回の日課として組みます。
+  summary: 大好物・好物・普通を1回ずつ。1日に3回好感度を上げる贈り物の使い分けを解説。
   scope: 筆者環境の観測です。同じ分類の複数ギフトで3分類分になるという意味ではありません。
   outline:
   - id: 1日3分類をそれぞれ1回ずつ

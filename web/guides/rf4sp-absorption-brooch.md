@@ -62,5 +62,5 @@ seo_description: RF4SPの属性別の素材と追加強化、物体Xの並び順
 
 - [RF4SP属性吸収ブローチ公開ガイド](https://github.com/j13343sh/Rune-Factory-Inheritance-Research/blob/main/game-guide/elemental-absorption-brooches/README.md)と日本語図。
 
-- [RF4SP ルーンプラーナ攻略](rune-prana.html)
+- [ルーンプラーナの装備・階層別攻略](rune-prana.html)
 - [実用装備・製作ガイド](practical-equipment.html)

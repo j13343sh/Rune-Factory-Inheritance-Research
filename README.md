@@ -1,4 +1,4 @@
-# Rune Factory Inheritance Research
+# Rune Factory Inheritance Research — RF装備継承研究
 
 **Research Website / 研究サイト:** [English equipment guide](https://j13343sh.github.io/Rune-Factory-Inheritance-Research/en/) · [日本語版](https://j13343sh.github.io/Rune-Factory-Inheritance-Research/)
 

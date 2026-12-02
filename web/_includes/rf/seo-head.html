@@ -24,6 +24,8 @@
 <meta property="og:description" content="{{ seo_description | escape }}">
 <meta property="og:url" content="{{ seo_url | escape }}">
 <meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
 {% if seo_visible != true or page.noindex == true %}
   <meta name="robots" content="noindex,follow">
 {% endif %}
@@ -38,7 +40,8 @@
       "name": {{ seo_title | jsonify | replace: '<', '\u003c' }},
       "description": {{ seo_description | jsonify | replace: '<', '\u003c' }},
       "url": {{ seo_url | jsonify | replace: '<', '\u003c' }},
-      "inLanguage": {{ page.seo_language | default: 'ja' | jsonify }}
+      "inLanguage": {{ page.seo_language | default: 'ja' | jsonify }}{% if page.url == '/' or page.url == '/index.html' %},
+      "isPartOf": {"@id": "https://j13343sh.github.io/#website"}{% endif %}
     }
   </script>
 {% endif %}

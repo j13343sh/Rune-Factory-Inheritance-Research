@@ -68,7 +68,7 @@
 - slug: cushion-method
   reading_order: 50
   reading_group: methods
-  title: クッション製法｜RF4SP・RF5
+  title: クッション製法｜靴の効果継承
   section: practice
   related:
   - rf4sp-combined-inheritance-method
@@ -107,7 +107,7 @@
 - slug: dummy-method
   reading_order: 60
   reading_group: methods
-  title: RF4SP サクラカブダミー製法
+  title: サクラカブダミー製法｜靴3種の継承
   section: practice
   related:
   - rf4sp-combined-inheritance-method
@@ -776,7 +776,7 @@
 - slug: weapon-category-shield
   reading_order: 140
   reading_group: design
-  title: メッシライト継承と盾の性能｜武器カテゴリ別の装備設計
+  title: メッシライト鉱石と盾の効果
   section: practice
   related:
   - resistance-design
@@ -1001,7 +1001,7 @@
 - slug: rf5-rocket-ghost
   reading_order: 110
   reading_group: design
-  title: ルンファク5 ロケットゴーストの作り方
+  title: ロケットゴースト｜移動速度アップの靴
   section: practice
   related:
   - inheritance-designer

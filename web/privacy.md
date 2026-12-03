@@ -27,3 +27,17 @@ Google Search ConsoleはGoogle検索での表示回数・クリック等の集�
 - [Googleによるパートナーサイトの情報利用](https://policies.google.com/technologies/partner-sites?hl=ja)
 
 同意しないアクセスや広告ブロッカーによるアクセスはGA4集計に含まれないため、集計値は全閲覧者数ではありません。
+
+## Cloudflare Web Analytics
+
+このホストのプロジェクト概要・研究サイト（英語版を含む）で計測を有効にしたページでは、Cloudflare, Inc. の Cloudflare Web Analytics を利用します。ページごとの閲覧状況、流入元、端末別の利用傾向、表示性能を集計し、サイトの改善に役立てます。
+
+ブラウザは `static.cloudflareinsights.com` から計測スクリプトを取得し、閲覧ページや参照元のURL、ページ読み込み時間や表示の安定性などの性能指標、ページ読み込みごとの識別子を `https://cloudflareinsights.com/cdn-cgi/rum` へ送信します。Cloudflareは通信処理で送信元IPアドレスを受け取ります。同社の説明では、計測用の送信元IPアドレスは処理したデータセンターで破棄され、主要なデータベースやログには保存されません。処理場所は通信経路により、閲覧した国・地域と異なることがあります。
+
+この計測スクリプトはCookieやブラウザのストレージを読み書きせず、Cloudflareはこのサービスで利用者個人を複数サイトにわたって追跡しないと説明しています。この計測は、上記のGoogle Analyticsの同意・撤回設定とは別に扱います。詳細は[Cloudflareのプライバシーポリシー](https://www.cloudflare.com/ja-jp/privacypolicy/)をご覧ください。
+
+## Analytics and privacy {#analytics-privacy-en}
+
+<div lang="en" markdown="1">
+Where enabled on this host, Cloudflare Web Analytics helps us understand page views, referrals, device trends, and performance. The script loads from `static.cloudflareinsights.com` and sends page and referrer URLs, a per-load identifier, and performance measurements to `https://cloudflareinsights.com/cdn-cgi/rum`. Cloudflare receives the source IP address in transit and says it discards it during processing. Cloudflare says the beacon does not use cookies or browser storage and does not track individuals across sites. This service is separate from the Google Analytics preference above. See [Cloudflare’s Privacy Policy](https://www.cloudflare.com/privacypolicy/).
+</div>

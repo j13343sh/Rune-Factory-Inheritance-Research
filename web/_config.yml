@@ -72,3 +72,6 @@ defaults:
     path: fields/rf6
   values:
     seo_public: false
+
+# Enable only after HQ approves production measurement.
+cloudflare_web_analytics_enabled: false

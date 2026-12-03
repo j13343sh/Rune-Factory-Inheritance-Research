@@ -19,6 +19,7 @@
       <h1>{{ page.title | escape }}</h1>
       {{ content }}
     </article>
+    <p><a href="{{ '/privacy.html' | relative_url }}#analytics-privacy-en">Analytics and privacy</a></p>
   </main>
-</body>
+{% include cloudflare-web-analytics.html %}</body>
 </html>

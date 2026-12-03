@@ -7,4 +7,4 @@
 {% else %}
 {% for work in site.data.rf_works %}{% if work.public %}{% assign any = false %}{% for g in site.data.rf_guides %}{% if g.category == page.category_id and g.works contains work.id and g.public %}{% assign any = true %}{% endif %}{% endfor %}{% if any %}<section><h2><a href="{{ '/works/' | append: work.slug | append: '.html' | relative_url }}">{{ work.id }}</a></h2><div class="entry-list">{% for g in site.data.rf_guides %}{% if g.category == page.category_id and g.works contains work.id and g.public %}{% include rf/article-card.html item=g description=true %}{% endif %}{% endfor %}</div></section>{% endif %}{% endif %}{% endfor %}
 {% endcase %}
-</main>{% include rf/footer.html %}</body></html>
+</main>{% include rf/footer.html %}{% include cloudflare-web-analytics.html %}</body></html>

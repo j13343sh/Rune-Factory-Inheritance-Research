@@ -153,7 +153,7 @@ permalink: /guides/auto-arrange-control.html
 - [シャッフル製法](shuffle-method.html)
 - [クッション・シャッフル複合製法](rf4sp-combined-inheritance-method.html)
 - [RF5の性能継承と多段階製作の仕組み](rf5-performance-inheritance.html)
-- [高難度装備継承の設計方法](advanced-inheritance-design.html)
+- [装備継承総合リファレンス](advanced-inheritance-design.html)
 
 ## 観測範囲について
 

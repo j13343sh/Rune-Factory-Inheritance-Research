@@ -98,5 +98,5 @@ RF5では防具に付与して農具を持った際に情報を確認できる�
 - [タリスマン反転と選択耐性](talisman-selective-resistance.html)
 - [RF5 おすすめの靴3選](rf5-recommended-shoes.html)
 - [RF5 おすすめアクセサリー8選](rf5-recommended-accessories.html)
-- [高難度装備継承の設計方法](advanced-inheritance-design.html)
+- [装備継承総合リファレンス](advanced-inheritance-design.html)
 - [実用装備・製作ガイド](practical-equipment.html)

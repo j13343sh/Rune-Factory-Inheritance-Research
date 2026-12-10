@@ -58,4 +58,4 @@ permalink: /guides/inheritance-designer.html
 
 RF5の確率表示は、対応するメッシライト継承条件での等確率・非復元モデルによる理論値です。RF4SPでは候補と3枠の競合を表示します。未確定の順序や抽選確率、特殊能力の発現は、完成品の鑑定や実機で確認してください。
 
-製法の選び方や仕組みは、[装備継承・アレンジの基礎知識](equipment-inheritance-guide.html)と[製法比較](method-comparison.html)で確認できます。
+製法の選び方や仕組みは、[装備継承・アレンジのステップガイド](equipment-inheritance-guide.html)と[製法比較](method-comparison.html)で確認できます。

@@ -50,7 +50,7 @@ permalink: /guides/inheritance-diagnosis.html
 
 </div>
 
-製法は組み合わせられます。[製法比較](method-comparison.html)と[高度な装備継承設計](advanced-inheritance-design.html)も参照してください。
+製法は組み合わせられます。[製法比較](method-comparison.html)と[装備継承総合リファレンス](advanced-inheritance-design.html)も参照してください。
 
 ## 製作条件を確認する {#conditions}
 

@@ -229,9 +229,10 @@
 - slug: equipment-inheritance-guide
   reading_order: 10
   reading_group: intro
-  title: 装備継承・アレンジの基礎知識｜RF4SP・RF5
+  title: 装備継承・アレンジのステップガイド
   section: practice
   related:
+  - advanced-inheritance-design
   - inheritance-designer
   - rf5-special-effect-inheritance
   - rf5-recommended-shoes
@@ -244,30 +245,36 @@
   - RF4SP
   - RF5
   status: candidate
-  summary: 製作、性能継承、アレンジ、強化を分けて、欲しい性能や特殊能力を設計します。
-  scope: RF4SP・RF5の共通入門です。作品の違いと、実測資料で確認できる条件を本文で示します。
+  summary: 基礎から学ぶ。装備を作って鑑定し、素材や投入順を選ぶ理由を8ステップで学びます。
+  scope: RF4SP・RF5向け。製作・鑑定の実習と模式図を使い、作品別の条件を確認します。
   outline:
+  - id: step-1
+    title: STEP 1　何を引き継ぎたいか決めよう
+    level: L2 条件・実践
   - id: crafting-slots
-    title: 製作時のアレンジと完成後の強化
+    title: STEP 2　作って鑑定しよう
     level: L2 条件・実践
   - id: performance
-    title: 性能継承とメッシライト
+    title: STEP 3　好きな外見に性能を引き継ごう
     level: L2 条件・実践
   - id: special-effects
-    title: 靴・アクセサリーの特殊能力
+    title: STEP 4　靴やアクセサリーの能力をまとめよう
     level: L2 条件・実践
   - id: arrangement-inheritance
-    title: アレンジ継承と候補の脱落
+    title: STEP 5　なぜ欲しい素材が残らないのか
     level: L2 条件・実践
-  - id: auto-arrange
-    title: オートアレンジと既存の内部アレンジ
+  - id: step-6
+    title: STEP 6　作り方を少し変えてみよう
+    level: L2 条件・実践
+  - id: step-7
+    title: STEP 7　実際のレシピを読み解こう
+    level: L2 条件・実践
+  - id: step-8
+    title: STEP 8　学んだことを確かめよう
     level: L2 条件・実践
   - id: object-x
-    title: 物体Xとアレンジ順序
-    level: L2 条件・実践
-  - id: appraisal
-    title: 装備鑑定と、うまくいかない場合
-    level: L2 条件・実践
+    title: 専門補足・物体Xと完成順
+    level: L4 根拠・限界
   public: true
   category: equipment
 - slug: inheritance-basics
@@ -1230,9 +1237,11 @@
 - slug: advanced-inheritance-design
   reading_order: 96
   reading_group: design
-  title: 高難度装備継承の設計方法
+  title: 装備継承総合リファレンス
   section: practice
   related:
+  - equipment-inheritance-guide
+  - practical-equipment
   - practical-design
   - auto-arrange-control
   - rf4sp-combined-inheritance-method
@@ -1242,23 +1251,29 @@
   - RF4SP
   - RF5
   status: candidate
-  summary: 欲しい装備から逆算し、調達から特殊能力の発現までを考えます。
-  scope: 通常継承を対象とする設計指針です。作品・カテゴリを確認して適用します。
+  summary: 自分で装備を設計する。欲しい性能・能力から候補と製法を比較し、完成までの経路を逆算します。
+  scope: RF4SP・RF5の設計・診断資料です。観測、限定モデル、未確定の条件を分けて示します。
   outline:
-  - id: design-goals
-    title: 最初に欲しい装備を決める
-    level: L2 条件・実践
-  - id: design-perspectives
-    title: 装備継承を五つの視点から考える
+  - id: methods
+    title: 製法を選ぶ
     level: L2 条件・実践
   - id: reverse-design
-    title: 最終装備から逆算する
+    title: 中間装備を逆算する
     level: L2 条件・実践
-  - id: conditional-guarantee
-    title: 確定製作と確率依存製作
+  - id: recipes
+    title: 製作経路を比較する
     level: L2 条件・実践
-  - id: effect-comparison
-    title: 作品による特殊能力の違い
+  - id: probability
+    title: 確率と製作負担を比べる
+    level: L2 条件・実践
+  - id: whole-build
+    title: 全身の耐性と強化枠を配分する
+    level: L2 条件・実践
+  - id: diagnosis
+    title: 症状から原因を調べる
+    level: L2 条件・実践
+  - id: simulator
+    title: シミュレーターを使う
     level: L2 条件・実践
   public: true
   category: equipment

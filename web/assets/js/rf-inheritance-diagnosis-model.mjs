@@ -6,7 +6,7 @@ export const guides = {
   performance: guide('rf5-performance-inheritance', 'RF5の性能継承'),
   arrange: guide('auto-arrange-control', 'オートアレンジ制御'),
   shield: guide('weapon-category-shield', '武器カテゴリと盾の性能'),
-  design: guide('advanced-inheritance-design', '高難度装備継承の設計方法'),
+  design: guide('advanced-inheritance-design', '装備継承総合リファレンス'),
   methods: guide('method-comparison', '製法比較'),
   comparison: guide('rf4sp-rf5-comparison', 'RF4SPとRF5の仕様比較'),
   rf4spSpecial: guide('rf4sp-messhilite-trials', 'RF4SP メッシライト検証'),

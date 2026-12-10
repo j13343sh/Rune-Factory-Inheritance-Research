@@ -38,3 +38,23 @@
   text-align: center;
   font-weight: 700;
 }
+
+.rf-inheritance-guide .rf-lesson-slots {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.rf-inheritance-guide .rf-slot-number {
+  display: block;
+  margin-bottom: .2rem;
+  font-weight: 700;
+}
+
+.rf-inheritance-guide .rf-lesson-supplement {
+  border-inline-start: .25rem solid #477657;
+}
+
+@media (max-width: 768px) {
+  .rf-inheritance-guide .rf-lesson-slots {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

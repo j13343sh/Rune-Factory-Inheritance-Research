@@ -104,9 +104,7 @@ RF5では、性能元に選ばれた装備自身がアレンジにも残るこ�
 
 ## RF4SPとの違い
 
-RF4SPでは、RF5のような通常の性能継承アレンジがないため、装備自身の種類と基礎性能の由来が一致します。
-
-靴やアクセサリーでは、装備自身の固有能力とアレンジによる特殊能力を組み合わせます。
+RF4SPの靴やアクセサリーでは、製作先の固有能力とアレンジによる特殊能力を組み合わせます。数値性能の継承については資料間に記述差があり、未確定です。
 
 一方、RF5では性能元を変更できるため、製作先の装備自身の固有能力が置き換わることがあります。
 
@@ -114,7 +112,7 @@ RF4SPで使っていた製作手順をRF5で試すときには、この違いに
 
 <figure id="a-04" class="rf-lesson inheritance-figure" markdown="0">
   <figcaption>通常製作の靴・アクセサリーを作品別に比較</figcaption>
-  <div class="inheritance-panels"><div class="inheritance-panel"><h3>RF4SP</h3><dl><div><dt>外見</dt><dd>A</dd></div><div><dt>性能元</dt><dd>装備自身のA</dd></div><div><dt>通常のアレンジ3枠</dt><dd>3枠｜特殊能力を組み合わせる</dd></div></dl></div><div class="inheritance-panel"><h3>RF5</h3><dl><div><dt>外見</dt><dd>A</dd></div><div><dt>性能元</dt><dd>B｜性能継承で選択</dd></div><div><dt>通常のアレンジ3枠</dt><dd>3枠｜特殊能力を組み合わせる</dd></div></dl></div></div>
+  <div class="inheritance-panels"><div class="inheritance-panel"><h3>RF4SP</h3><dl><div><dt>外見</dt><dd>A</dd></div><div><dt>固有能力</dt><dd>製作先A由来</dd></div><div><dt>数値性能の継承</dt><dd>未確定</dd></div><div><dt>通常のアレンジ3枠</dt><dd>3枠｜特殊能力を組み合わせる</dd></div></dl></div><div class="inheritance-panel"><h3>RF5</h3><dl><div><dt>外見</dt><dd>A</dd></div><div><dt>性能元</dt><dd>B｜性能継承で選択</dd></div><div><dt>通常のアレンジ3枠</dt><dd>3枠｜特殊能力を組み合わせる</dd></div></dl></div></div>
   <p class="inheritance-note">RF5の性能元は通常のアレンジ3枠とは独立しています。</p>
 </figure>
 

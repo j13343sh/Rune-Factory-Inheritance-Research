@@ -10,7 +10,7 @@ seo_title: シャッフル製法｜RF4SP・RF5の装備継承と投入順
 seo_description: RF4SP・RF5で使えるシャッフル製法。不要な抽選条件を減らす投入順の工夫を、RF5の実機比較とRF4SPのアクセサリー実践例で紹介します。
 ---
 
-[装備継承・アレンジの基礎知識](equipment-inheritance-guide.html)で、枠の違いと作品ごとの特殊能力を確認できます。
+[装備継承・アレンジのステップガイド](equipment-inheritance-guide.html)で、枠の違いと作品ごとの特殊能力を確認できます。
 
 <h2 id="shuffle-quiz">同じ素材なのに運ゲーになるのはどちら？</h2>
 

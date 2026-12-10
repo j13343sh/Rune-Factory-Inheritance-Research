@@ -28,7 +28,14 @@ seo_title: 装備継承・アレンジの基礎知識｜RF4SP・RF5｜RF装備�
 <figure id="d01" class="rf-lesson">
 <figcaption>製作画面の枠と完成品に残る枠</figcaption>
 <p>投入6枠（必須素材3個の例）</p>
-<ol class="rf-slots"><li>必須</li><li>必須</li><li>必須</li><li>追加可</li><li>追加可</li><li>追加可</li></ol>
+<ol class="rf-slots rf-lesson-slots" role="list">
+  <li class="rf-craft-required"><span class="rf-slot-number">1</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#material"></use></svg><span>必須素材</span><small>必須</small></li>
+  <li class="rf-craft-required"><span class="rf-slot-number">2</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#material"></use></svg><span>必須素材</span><small>必須</small></li>
+  <li class="rf-craft-required"><span class="rf-slot-number">3</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#material"></use></svg><span>必須素材</span><small>必須</small></li>
+  <li class="rf-craft-extra"><span class="rf-slot-number">4</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#material"></use></svg><span>追加できる枠</span><small>追加</small></li>
+  <li class="rf-craft-extra"><span class="rf-slot-number">5</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#material"></use></svg><span>追加できる枠</span><small>追加</small></li>
+  <li class="rf-craft-extra"><span class="rf-slot-number">6</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#material"></use></svg><span>追加できる枠</span><small>追加</small></li>
+</ol>
 <p>完成品のアレンジ枠</p>
 <ol class="rf-slots"><li>アレンジ</li><li>アレンジ</li><li>アレンジ</li></ol>
 <p>完成後に使う強化枠</p>
@@ -39,8 +46,30 @@ seo_title: 装備継承・アレンジの基礎知識｜RF4SP・RF5｜RF装備�
 
 細工レシピLv15、必須素材は銅1個。銅2個と虫の皮1個を用意し、強化せずに次の2個を作ります。通常で作った盾を追加素材に使う必要はありません。レシピを作れる状態かゲーム内で確認してください。
 
-<figure class="rf-lesson" markdown="0"><figcaption>通常のラウンドシールド</figcaption><ol class="rf-slots rf-lesson-slots"><li><span class="rf-slot-number">1</span>銅</li><li><span class="rf-slot-number">2</span>空</li><li><span class="rf-slot-number">3</span>空</li><li><span class="rf-slot-number">4</span>空</li><li><span class="rf-slot-number">5</span>空</li><li><span class="rf-slot-number">6</span>空</li></ol></figure>
-<figure class="rf-lesson" markdown="0"><figcaption>虫の皮を追加したラウンドシールド</figcaption><ol class="rf-slots rf-lesson-slots"><li><span class="rf-slot-number">1</span>銅</li><li><span class="rf-slot-number">2</span>虫の皮</li><li><span class="rf-slot-number">3</span>空</li><li><span class="rf-slot-number">4</span>空</li><li><span class="rf-slot-number">5</span>空</li><li><span class="rf-slot-number">6</span>空</li></ol></figure>
+<figure id="round-shield-basic" class="rf-lesson rf-craft-board" markdown="0">
+<figcaption>通常のラウンドシールド</figcaption>
+<ol class="rf-slots rf-lesson-slots" role="list">
+  <li class="rf-craft-required"><span class="rf-slot-number">1</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#copper"></use></svg><span>銅</span><small>必須</small></li>
+  <li class="rf-craft-empty"><span class="rf-slot-number">2</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#empty"></use></svg><span>空き</span><small></small></li>
+  <li class="rf-craft-empty"><span class="rf-slot-number">3</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#empty"></use></svg><span>空き</span><small></small></li>
+  <li class="rf-craft-empty"><span class="rf-slot-number">4</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#empty"></use></svg><span>空き</span><small></small></li>
+  <li class="rf-craft-empty"><span class="rf-slot-number">5</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#empty"></use></svg><span>空き</span><small></small></li>
+  <li class="rf-craft-empty"><span class="rf-slot-number">6</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#empty"></use></svg><span>空き</span><small></small></li>
+</ol>
+<p class="rf-craft-check"><span>製作 → <svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#shield"></use></svg>ラウンドシールド</span><span>→ <svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#appraise"></use></svg>鑑定で通常品を確認</span></p>
+</figure>
+<figure id="round-shield-extra" class="rf-lesson rf-craft-board" markdown="0">
+<figcaption>虫の皮を追加したラウンドシールド</figcaption>
+<ol class="rf-slots rf-lesson-slots" role="list">
+  <li class="rf-craft-required"><span class="rf-slot-number">1</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#copper"></use></svg><span>銅</span><small>必須</small></li>
+  <li class="rf-craft-extra"><span class="rf-slot-number">2</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#shell"></use></svg><span>虫の皮</span><small>追加</small></li>
+  <li class="rf-craft-empty"><span class="rf-slot-number">3</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#empty"></use></svg><span>空き</span><small></small></li>
+  <li class="rf-craft-empty"><span class="rf-slot-number">4</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#empty"></use></svg><span>空き</span><small></small></li>
+  <li class="rf-craft-empty"><span class="rf-slot-number">5</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#empty"></use></svg><span>空き</span><small></small></li>
+  <li class="rf-craft-empty"><span class="rf-slot-number">6</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#empty"></use></svg><span>空き</span><small></small></li>
+</ol>
+<p class="rf-craft-check"><span>製作 → <svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#shield"></use></svg>ラウンドシールド</span><span>→ <svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#appraise"></use></svg>残った素材と数値を確認</span></p>
+</figure>
 
 通常のラウンドシールドの資料上の基礎値は防御15・魔防7、虫の皮の素材効果は防御+1・毒抵抗+15%です。追加した完成品の値を実測済みとして示しているわけではありません。素材Lvなどの条件を揃え、実際の完成品を比較しましょう。
 
@@ -80,13 +109,24 @@ RF4SPでは製作先自身の固有能力、RF5では性能継承が成立した
 
 **RF4SP**：細工Lv43の手編みのマフラーを選び、必須素材の毛糸玉4個にハートのペンダント1個を追加して製作します。
 
-<figure class="rf-lesson" markdown="0"><figcaption>RF4SPの手編みのマフラー</figcaption><ol class="rf-slots rf-lesson-slots"><li><span class="rf-slot-number">1</span>毛糸玉</li><li><span class="rf-slot-number">2</span>毛糸玉</li><li><span class="rf-slot-number">3</span>毛糸玉</li><li><span class="rf-slot-number">4</span>毛糸玉</li><li><span class="rf-slot-number">5</span>ハートのペンダント</li><li><span class="rf-slot-number">6</span>空</li></ol></figure>
+<figure id="wool-scarf-craft" class="rf-lesson rf-craft-board" markdown="0">
+<figcaption>RF4SPの手編みのマフラー</figcaption>
+<ol class="rf-slots rf-lesson-slots" role="list">
+  <li class="rf-craft-required"><span class="rf-slot-number">1</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#yarn"></use></svg><span>毛糸玉</span><small>必須</small></li>
+  <li class="rf-craft-required"><span class="rf-slot-number">2</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#yarn"></use></svg><span>毛糸玉</span><small>必須</small></li>
+  <li class="rf-craft-required"><span class="rf-slot-number">3</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#yarn"></use></svg><span>毛糸玉</span><small>必須</small></li>
+  <li class="rf-craft-required"><span class="rf-slot-number">4</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#yarn"></use></svg><span>毛糸玉</span><small>必須</small></li>
+  <li class="rf-craft-extra"><span class="rf-slot-number">5</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#pendant"></use></svg><span>ハートのペンダント</span><small>追加</small></li>
+  <li class="rf-craft-empty"><span class="rf-slot-number">6</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#empty"></use></svg><span>空き</span><small></small></li>
+</ol>
+<p class="rf-craft-check"><span>製作 → <svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#scarf"></use></svg>手編みのマフラー</span><span>→ <svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#appraise"></use></svg>ペンダントの保持と効果を確認</span></p>
+</figure>
 
 製作先のマフラーの固有能力と、アレンジに残るペンダントの能力を狙います。ペンダントの内部や今回の必須素材から候補が増える場合があるので、完成後に鑑定します。調達には細工43が必要なため最初の実習とは分けています。[育成攻略](rf4sp-skill-training.html)も参考にできます。
 
 **RF5**：通常レシピはゲーム内で確認してください。追加2枠が確保できる場合の投入順を示します。最初のペンダントは内部空を鑑定で確認します。
 
-<figure class="rf-lesson" markdown="0"><figcaption>RF5の手編みのマフラーで確認する投入順</figcaption><p>必須素材と配置はゲーム内レシピを確認します。</p><ol class="rf-flow"><li>ハートのペンダント</li><li>手編みのマフラー（改善例で追加）</li></ol></figure>
+<figure class="rf-lesson" markdown="0"><figcaption>RF5の手編みのマフラーで確認する投入順</figcaption><p>必須素材と配置はゲーム内レシピを確認します。</p><ol class="rf-flow"><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#pendant"></use></svg>ハートのペンダント</li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#scarf"></use></svg>手編みのマフラー（改善例で追加）</li></ol></figure>
 
 |比較|追加順|性能元|狙い・結果|
 |---|---|---|---|
@@ -114,9 +154,9 @@ RF4SPでは製作先自身の固有能力、RF5では性能継承が成立した
 直接追加した素材、素材装備が以前から持つ内部アレンジ、靴・アクセサリー本体、今回の必須素材からの自動補充が主な出所です。追加なしの通常製作では必須素材3個以下なら補充0、4個なら1、5個なら2が基本です。追加や継承があると変わるので一律に当てはめません。
 
 <figure id="d07" class="rf-lesson"><figcaption>必須素材数と新規オートアレンジの目安</figcaption>
-<details><summary>必須素材3個</summary><p>自動アレンジ 0枠</p><ol class="rf-slots"><li>空き</li><li>空き</li><li>空き</li></ol></details>
-<details><summary>必須素材4個</summary><p>自動アレンジ 1枠</p><ol class="rf-slots"><li>自動</li><li>空き</li><li>空き</li></ol></details>
-<details open><summary>必須素材5個</summary><p>自動アレンジ 2枠</p><ol class="rf-slots"><li>自動</li><li>自動</li><li>空き</li></ol></details></figure>
+<details><summary>必須素材3個</summary><p>自動アレンジ 0枠</p><ol class="rf-slots"><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#empty"></use></svg><span>空き</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#empty"></use></svg><span>空き</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#empty"></use></svg><span>空き</span></li></ol></details>
+<details><summary>必須素材4個</summary><p>自動アレンジ 1枠</p><ol class="rf-slots"><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#auto"></use></svg><span>自動</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#empty"></use></svg><span>空き</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#empty"></use></svg><span>空き</span></li></ol></details>
+<details open><summary>必須素材5個</summary><p>自動アレンジ 2枠</p><ol class="rf-slots"><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#auto"></use></svg><span>自動</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#auto"></use></svg><span>自動</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#empty"></use></svg><span>空き</span></li></ol></details></figure>
 
 <figure id="d08" class="rf-lesson"><figcaption>完成品に想定外の素材が残る二つの経路</figcaption><dl><dt>新規オートアレンジ</dt><dd>今回のレシピの必須素材から新たに生じます。</dd><dt>既存内部アレンジ</dt><dd>素材に使った装備が以前から保持している情報が参照される場合があります。</dd></dl><p>どちらも完成品の構成に影響します。鑑定では、表示された素材がどこから来たかも確認します。</p></figure>
 
@@ -138,7 +178,18 @@ RF4SPでは製作先自身の固有能力、RF5では性能継承が成立した
 
 RF5のロケットゴーストは移動速度を狙う靴の製作例です。スニーキングブーツの必須素材3枠をゲーム内で確認し、次の順に追加します。
 
-<figure class="rf-lesson" markdown="0"><figcaption>RF5ロケットゴーストの投入順</figcaption><ol class="rf-slots rf-lesson-slots"><li><span class="rf-slot-number">1</span>必須素材</li><li><span class="rf-slot-number">2</span>必須素材</li><li><span class="rf-slot-number">3</span>必須素材</li><li><span class="rf-slot-number">4</span>内部空を確認したレザーブーツ</li><li><span class="rf-slot-number">5</span>ゴーストブーツ</li><li><span class="rf-slot-number">6</span>ロケットウィング</li></ol></figure>
+<figure id="rocket-ghost-craft" class="rf-lesson rf-craft-board" markdown="0">
+<figcaption>RF5ロケットゴーストの投入順</figcaption>
+<ol class="rf-slots rf-lesson-slots" role="list">
+  <li class="rf-craft-required"><span class="rf-slot-number">1</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#material"></use></svg><span>必須素材</span><small>必須</small></li>
+  <li class="rf-craft-required"><span class="rf-slot-number">2</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#material"></use></svg><span>必須素材</span><small>必須</small></li>
+  <li class="rf-craft-required"><span class="rf-slot-number">3</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#material"></use></svg><span>必須素材</span><small>必須</small></li>
+  <li class="rf-craft-extra"><span class="rf-slot-number">4</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#boots"></use></svg><span>内部空を確認したレザーブーツ</span><small>追加</small></li>
+  <li class="rf-craft-extra"><span class="rf-slot-number">5</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#boots"></use></svg><span>ゴーストブーツ</span><small>追加</small></li>
+  <li class="rf-craft-extra"><span class="rf-slot-number">6</span><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#boots"></use></svg><span>ロケットウィング</span><small>追加</small></li>
+</ol>
+<p class="rf-craft-check"><span>製作 → <svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#boots"></use></svg>スニーキングブーツ</span><span>→ <svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#appraise"></use></svg>3種の保持と効果を確認</span></p>
+</figure>
 
 レザー本体・ゴースト本体・ロケット本体を候補にする構成です。レザーブーツは不要な内部参照を抑える役割を持ち、RF5では性能元にもなります。**製作先・外見はスニーキングブーツ、性能元はレザーブーツ**です。実演の鑑定では3種類が表示されていますが、事前内部状態の独立確認・反復再現率・完全な効果発現は未確認です。[製作例と実演](rf5-rocket-ghost.html#rocket-recipe)で確認できます。
 
@@ -191,24 +242,24 @@ RF5のロケットゴーストは移動速度を狙う靴の製作例です。�
 <summary>3候補：順序を維持する基本例</summary>
 <p>通常の直接アレンジで、再抽選がない場合</p>
 <p><strong>素材投入順</strong></p>
-<ol class="rf-slots"><li>物体X</li><li>無力のリンゴ</li><li>無力のリンゴ</li></ol>
+<ol class="rf-slots"><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#object"></use></svg><span>物体X</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#apple"></use></svg><span>無力のリンゴ</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#apple"></use></svg><span>無力のリンゴ</span></li></ol>
 <p class="rf-order-arrow"><span aria-hidden="true">↓</span> 再抽選なし</p>
 <p><strong>完成品のアレンジ枠（投入順を維持）</strong></p>
-<ol class="rf-slots"><li>物体X</li><li>無力のリンゴ</li><li>無力のリンゴ</li></ol>
+<ol class="rf-slots"><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#object"></use></svg><span>物体X</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#apple"></use></svg><span>無力のリンゴ</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#apple"></use></svg><span>無力のリンゴ</span></li></ol>
 </details>
 <details>
 <summary>4候補：再抽選で残る素材や並び順が変わる例</summary>
 <p><strong>継承候補</strong></p>
-<ol class="rf-slots"><li>物体X</li><li>無力のリンゴ</li><li>無力のリンゴ</li><li>カブの種</li></ol>
+<ol class="rf-slots"><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#object"></use></svg><span>物体X</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#apple"></use></svg><span>無力のリンゴ</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#apple"></use></svg><span>無力のリンゴ</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#seed"></use></svg><span>カブの種</span></li></ol>
 <p class="rf-order-arrow"><span aria-hidden="true">↓</span> 再抽選</p>
 <p><strong>完成品のアレンジ枠</strong></p>
 <p>60回の検証では、以下の3例をいずれも観測しました。</p>
 <p>例1：リンゴ1個が脱落</p>
-<ol class="rf-slots"><li>物体X</li><li>無力のリンゴ</li><li>カブの種</li></ol>
+<ol class="rf-slots"><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#object"></use></svg><span>物体X</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#apple"></use></svg><span>無力のリンゴ</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#seed"></use></svg><span>カブの種</span></li></ol>
 <p>例2：例1と同じ素材が残り、並び順が変化</p>
-<ol class="rf-slots"><li>カブの種</li><li>物体X</li><li>無力のリンゴ</li></ol>
+<ol class="rf-slots"><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#seed"></use></svg><span>カブの種</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#object"></use></svg><span>物体X</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#apple"></use></svg><span>無力のリンゴ</span></li></ol>
 <p>例3：カブの種が脱落</p>
-<ol class="rf-slots"><li>無力のリンゴ</li><li>物体X</li><li>無力のリンゴ</li></ol>
+<ol class="rf-slots"><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#apple"></use></svg><span>無力のリンゴ</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#object"></use></svg><span>物体X</span></li><li><svg class="rf-craft-icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/img/rf-craft-icons.svg' | relative_url }}#apple"></use></svg><span>無力のリンゴ</span></li></ol>
 </details>
 <p>候補と完成枠の関係を説明する図です。実機の抽選を再現するものではありません。</p>
 </figure>

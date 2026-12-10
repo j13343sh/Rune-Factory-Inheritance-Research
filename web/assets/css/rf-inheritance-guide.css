@@ -40,7 +40,7 @@
 }
 
 .rf-inheritance-guide .rf-lesson-slots {
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .rf-inheritance-guide .rf-slot-number {
@@ -53,8 +53,61 @@
   border-inline-start: .25rem solid #477657;
 }
 
-@media (max-width: 768px) {
-  .rf-inheritance-guide .rf-lesson-slots {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
+.rf-inheritance-guide .rf-lesson-slots {
+  max-width: 28rem;
+  gap: .45rem;
+}
+
+.rf-inheritance-guide .rf-craft-icon {
+  display: inline-block;
+  width: 1.5rem;
+  height: 1.5rem;
+  flex: none;
+  vertical-align: middle;
+}
+
+.rf-inheritance-guide .rf-slots .rf-craft-icon {
+  display: block;
+  margin: .12rem auto;
+}
+
+.rf-inheritance-guide .rf-lesson-slots li {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  min-width: 0;
+  padding: .32rem;
+  line-height: 1.4;
+}
+.rf-inheritance-guide .rf-lesson-slots li > span { max-width: 100%; }
+.rf-inheritance-guide .rf-slot-number {
+  color: #3e624e;
+  font-size: .85rem;
+  font-variant-numeric: tabular-nums;
+}
+.rf-inheritance-guide .rf-lesson-slots small {
+  font-size: .75rem;
+  color: #375648;
+}
+.rf-inheritance-guide .rf-lesson-slots .rf-craft-required {
+  background: #e7eee3;
+  border-color: #809a86;
+}
+.rf-inheritance-guide .rf-lesson-slots .rf-craft-extra {
+  background: #fff9ee;
+  border-color: #b39468;
+}
+.rf-inheritance-guide .rf-lesson-slots .rf-craft-empty {
+  background: transparent;
+  border-style: dashed;
+  color: #4c6055;
+}
+.rf-inheritance-guide .rf-craft-check {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .8rem;
+  margin-bottom: 0;
+}
+.rf-inheritance-guide .rf-craft-check .rf-craft-icon {
+  margin-inline: .15em;
 }

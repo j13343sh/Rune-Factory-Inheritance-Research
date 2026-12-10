@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="copper" viewBox="0 0 24 24"><path fill="#aa5d38" d="m4 16 3-9 8-4 6 5-2 10-8 3Z"/><path fill="#dc9361" d="m7 7 8-4 1 8-8 3Z"/><path fill="#743a2a" d="m19 18-8 3-3-7 8-3 5-3Z"/></symbol>
+  <symbol id="shell" viewBox="0 0 24 24"><path fill="#6b633a" d="M3 18C4 7 11 3 18 5l3 5-3 9c-6 3-10 2-15-1Z"/><path d="M5 15c5 1 11-2 15-7m-9 11 3-7-3-5" fill="none" stroke="#e2c782" stroke-width="1.4"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#935d3d" stroke="#593b2c" stroke-width="1.5"/><circle cx="12" cy="12" r="6" fill="none" stroke="#e3bd81"/><circle cx="12" cy="12" r="2.6" fill="#eed4a4"/></symbol>
+  <symbol id="yarn" viewBox="0 0 24 24"><circle cx="12" cy="11" r="8" fill="#eee0bb" stroke="#815941" stroke-width="1.3"/><path d="m5 8 8 10m-5-14 10 12M6 15l11-9m-5 15c2 1 6 1 8-1" stroke="#9b6a51" fill="none" stroke-width="1.3"/></symbol>
+  <symbol id="scarf" viewBox="0 0 24 24"><path d="M5 4h14v5h-3v12h-4V9h-2v9H6V9H5Z" fill="#ad644b" stroke="#733b35"/><path d="M6 6h12m-5 6h2m-2 3h2m-8-3h2" stroke="#f3d7a6"/></symbol>
+  <symbol id="pendant" viewBox="0 0 24 24"><path d="M5 4c2 7 4 9 7 10 3-1 5-3 7-10" stroke="#8b663c" stroke-width="1.5" fill="none"/><path d="M12 21C4 16 7 10 12 14c5-4 8 2 0 7Z" fill="#ac5a59" stroke="#733b35"/></symbol>
+  <symbol id="boots" viewBox="0 0 24 24"><path fill="#824d37" stroke="#54362f" d="M7 4h8l-1 10h4c4 0 5 6 1 6H5V16Z"/><path d="M6 17h14M8 7h6m-5 3h5" fill="none" stroke="#ddba86"/></symbol>
+  <symbol id="apple" viewBox="0 0 24 24"><path fill="#28252c" stroke="#121014" d="M12 8c6-5 10 1 8 6-2 6-4 7-8 5-4 2-6 1-8-5-2-5 2-11 8-6Z"/><path d="M12 8c0-3 1-5 3-6m-7 8c-1 1-1 3 0 4" fill="none" stroke="#817b88" stroke-width="1.4"/></symbol>
+  <symbol id="object" viewBox="0 0 24 24"><path d="m4 12 8-8 8 8-8 8Z" fill="#655c79"/><path d="m9 9 6 6m0-6-6 6" stroke="#fff" stroke-width="1.6"/></symbol>
+  <symbol id="seed" viewBox="0 0 24 24"><path d="M6 17c-4-5 2-12 6-10 4 4 0 12-6 10Zm8 2c-2-3 1-8 6-8 2 5-1 9-6 8Z" fill="#8c623f"/></symbol>
+  <symbol id="empty" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3" fill="none" stroke="#77867b" stroke-width="1.4" stroke-dasharray="3 2"/></symbol>
+  <symbol id="auto" viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-3-6M14 3l4 3-4 3m-2 0v6m-3-3h6" fill="none" stroke="#32644d" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="material" viewBox="0 0 24 24"><path d="m12 3 8 5v8l-8 5-8-5V8Z" fill="#dae5db" stroke="#4e745e"/><path d="m4 8 8 5 8-5m-8 5v8" fill="none" stroke="#4e745e"/></symbol>
+  <symbol id="appraise" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6" fill="#edf2e9" stroke="#3d6651" stroke-width="2"/><path d="m14 14 6 6" stroke="#3d6651" stroke-width="2"/></symbol>
+</svg>

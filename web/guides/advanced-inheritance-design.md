@@ -19,7 +19,7 @@ seo_title: 装備継承総合リファレンス｜RF4SP・RF5
 **目的から探す**
 
 - [製法を選ぶ](#methods)・[実演経路を比べる](#recipes)・[中間装備を逆算する](#reverse-design)
-- [候補プールを設計する](#candidate-count-model)・[確率と製作負担](#probability)・[組合せ確率を比べる](#combination-model)
+- [候補プールを設計する](#candidate-count-model)・[保持集合と完成順](#combinations-and-permutations)・[確率と製作負担](#probability)・[組合せ確率を比べる](#combination-model)
 - [95%・99%の試行計画](#cumulative-success)・[分割セーブ](#checkpoint-strategy)・[製作時間を比べる](#crafting-effort)・[全身で耐性と強化枠を配分する](#whole-build)
 - [シミュレーターを使う](#simulator)・[鑑定と効果を確認する](#verify-effects)
 
@@ -95,7 +95,7 @@ RF4SPの靴・アクセサリーの数値性能継承は公開資料間に記述
 |その他・4|1|1|1|0|
 |その他・5|2|2|1|0|
 
-補充前候補数n、必須素材数rとすると、この限定表は a=min(max(0,r−3),max(0,3−n)) で説明できます。全条件で実測された式ではありません。補充ゼロでも4候補以上なら競合します。購入品や報酬品の内部は個体ごとに確認し、空と未確認を区別します。
+補充前候補数nは、参照された内部アレンジ数に、本体が候補になる場合の1個を加えた数です。この表は通常の同カテゴリ装備1個のみを追加し、別の追加素材など他の候補がない条件なので、それらの候補は含みません。必須素材数をrとすると、この限定表は a=min(max(0,r−3),max(0,3−n)) で説明できます。全条件で実測された式ではありません。補充ゼロでも4候補以上なら競合します。購入品や報酬品の内部は個体ごとに確認し、空と未確認を区別します。
 
 根拠：[オートアレンジ制御](auto-arrange-control.html)。
 
@@ -121,7 +121,7 @@ RF4SPの靴・アクセサリーの数値性能継承は公開資料間に記述
 
 ## 候補数モデル ― 候補プールを設計する {#candidate-count-model}
 
-完成アレンジに残り得る候補の集まりを**候補プール**と呼びます。候補数モデルは、候補の数・内訳・出所を把握し、欲しい構成を得る製作経路を組み立てるための研究モデルです。たとえばA・B・C・Xから3個を引くと、不要なXを引くと失敗します。Xの参入を避け、目的の3候補だけにできれば、枠競合による脱落を避けられます。
+完成アレンジに残り得る候補の集まりを**候補プール**と呼びます。候補数モデルでは、候補の出所・個数・構成に加えて、観測で分かっている選択や完成順の特性も考慮し、目的の装備が完成する経路を組み立てます。候補数モデルは、候補の数・内訳・出所を把握し、欲しい構成を得る製作経路を組み立てるための研究モデルです。たとえばA・B・C・Xから3個を引くと、不要なXを引くと失敗します。Xの参入を避け、目的の3候補だけにできれば、枠競合による脱落を避けられます。
 
 1. 追加素材、内部アレンジ、装備本体、自動補充から候補を把握する。
 2. 不要候補の参入を抑えるか、必要な種類を増やすか、中間装備で候補を供給する。
@@ -129,7 +129,18 @@ RF4SPの靴・アクセサリーの数値性能継承は公開資料間に記述
 
 <figure id="m02" class="rf-math-figure" markdown="0"><figcaption>候補プールを変える三つの例</figcaption><ul class="rf-math-flow"><li><strong>不要候補を避ける</strong><br>ABCX → ABC（目標 ABC）<br>25% → 100%</li><li><strong>代替できる目的候補を増やす</strong><br>AAAX → AAAAX（目標 AAA）<br>25% → 40%</li><li><strong>同じ1種だけ増やすと競合する</strong><br>ABCX → AABCX（目標 ABC）<br>25% → 20%</li></ul><p>等確率・非復元・順序不問の数理例です。Xは不要候補です。</p></figure>
 
-[クッション](cushion-method.html)は不要な内部候補の参照を抑え、[シャッフル](shuffle-method.html)は投入順で参照対象を変えます。[ダミー](dummy-method.html)は一時的な候補を使い中間装備を整え、多積みは目的素材の候補数を調整します。[複合製法](rf4sp-combined-inheritance-method.html)はこれらの操作を組み合わせます。成立条件は[製法の選び方](#methods)を参照してください。
+### 目的に合わせて候補プールを設計する {#pool-design-methods}
+
+|設計手段|候補プールへの働きかけ|
+|---|---|
+|[クッション製法](cushion-method.html)|不要な内部参照を抑え、候補集合を絞る|
+|多積み|目的素材の個数を調整して、成功する組合せを増やす|
+|[シャッフル製法](shuffle-method.html)|投入順で参照する装備を変え、候補構成や性能元を調整する|
+|[ダミー製法](dummy-method.html)|一時的な候補を使って中間装備を整え、選択・完成順の観測を経路設計に活用する|
+
+RF4SPのダミー製法では、候補プールの特性と前後の工程を合わせて設計します。候補数を減らさずに目的の候補を残しやすくする経路もあります。素材が残るかと、残った素材がどこに並ぶかは別々に確認します。候補選択・順序決定の具体的な重み、重みが決まる条件、内部抽選アルゴリズムは未確定です。
+
+[複合製法](rf4sp-combined-inheritance-method.html)はこれらの操作を組み合わせます。成立条件は[製法の選び方](#methods)を参照してください。
 
 3候補以内でも、性能元・完成順・効果発現は別途確認します。候補プールは観測から設計を支える概念で、実際の候補生成アルゴリズムや抽選方式には未確定な部分があります。
 
@@ -231,11 +242,24 @@ RF4SPは手編みのマフラー（細工43、毛糸玉4）にハートのペン
 
 ### 組合せ確率モデル {#combination-model}
 
-候補集合が固定され、別々の候補から重複なしで3個を選び、すべての3個組が等確率で、成功が種類と個数で決まる場合を考えます。順序が必要な構成や候補数3未満にはこの式を適用できません。
+#### 候補数3以下で保持集合が決まる理由 {#retention-combinations}
 
-全組合せ数は **C(N, 3)**、理論成功率は **成功組合せ数 ÷ 全組合せ数**。たとえば5候補の3個組は10通りで、目的の3個を選べる組が4通りなら40%です。
+候補プールが確定し、同種でも候補を一つずつ区別して、保持可能な候補を最大3枠まで保持する場合を考えます。順序を問わない保持集合の数は、候補数をAとして **C(A, min(A, 3))** です。3候補以下ならすべてを保持するので **C(A, A) = 1**。候補0個の1通りは、何も入らない空集合です。
 
-<figure id="m03" class="rf-math-figure" markdown="0"><figcaption>候補数Nと3個組の数</figcaption><ul class="rf-math-bars"><li><span>3候補 <strong>1通り</strong></span><span class="rf-math-track" aria-hidden="true"><i style="width:2.857143%"></i></span></li><li><span>4候補 <strong>4通り</strong></span><span class="rf-math-track" aria-hidden="true"><i style="width:11.428571%"></i></span></li><li><span>5候補 <strong>10通り</strong></span><span class="rf-math-track" aria-hidden="true"><i style="width:28.571429%"></i></span></li><li><span>6候補 <strong>20通り</strong></span><span class="rf-math-track" aria-hidden="true"><i style="width:57.142857%"></i></span></li><li><span>7候補 <strong>35通り</strong></span><span class="rf-math-track" aria-hidden="true"><i style="width:100.000000%"></i></span></li></ul><p>棒は全組合せ数を示します。</p></figure>
+クッション製法などで候補を3個以下に絞れれば、この条件では保持集合の選択肢を1通りにできます。欲しい候補がその集合に含まれるか、完成順、性能元、特殊効果の発現はそれぞれ確認します。
+
+<figure id="m03" class="rf-math-figure" markdown="0"><figcaption>候補数Aと順序を問わない保持集合の数</figcaption><ul class="rf-math-bars"><li><span>0候補 · C(0, 0) <strong>1通り</strong></span><span class="rf-math-track" aria-hidden="true"><i style="width:2.857143%"></i></span></li><li><span>1候補 · C(1, 1) <strong>1通り</strong></span><span class="rf-math-track" aria-hidden="true"><i style="width:2.857143%"></i></span></li><li><span>2候補 · C(2, 2) <strong>1通り</strong></span><span class="rf-math-track" aria-hidden="true"><i style="width:2.857143%"></i></span></li><li><span>3候補 · C(3, 3) <strong>1通り</strong></span><span class="rf-math-track" aria-hidden="true"><i style="width:2.857143%"></i></span></li><li><span>4候補 · C(4, 3) <strong>4通り</strong></span><span class="rf-math-track" aria-hidden="true"><i style="width:11.428571%"></i></span></li><li><span>5候補 · C(5, 3) <strong>10通り</strong></span><span class="rf-math-track" aria-hidden="true"><i style="width:28.571429%"></i></span></li><li><span>6候補 · C(6, 3) <strong>20通り</strong></span><span class="rf-math-track" aria-hidden="true"><i style="width:57.142857%"></i></span></li><li><span>7候補 · C(7, 3) <strong>35通り</strong></span><span class="rf-math-track" aria-hidden="true"><i style="width:100.000000%"></i></span></li></ul><p>0候補の保持集合は空集合です。棒は組合せ数を示します。</p></figure>
+
+#### 組合せと順列 {#combinations-and-permutations}
+
+|考える対象|A・B・Cをすべて保持する場合|
+|---|---|
+|組合せ（何が残るか）|C(3, 3) = 1。保持集合は {A, B, C} の1通り。|
+|順列（どう並ぶか）|₃P₃ = 3! = 6。数学上の並び方は ABC、ACB、BAC、BCA、CAB、CBA。|
+
+RF4SPでは全候補が残る条件でも、完成順が効果に関わる構成があります。6通りは数学上の数で、実機で全順列が発生することや等確率になることは未確認です。[保持・競合・完成順](#retention-order)、[物体Xの完成順](#whole-build)、[RF4SPの順序検証](rf4sp-item-order.html)を参照してください。
+
+候補から3個を非復元で選び、全3個組が等確率で、種類と個数だけで成否が決まるモデルでは、**理論成功率 = 成功組合せ数 ÷ 全組合せ数**です。たとえば5候補の3個組は C(5, 3) = 10通りで、成功する組が4通りなら40%です。3候補未満や順序依存の成否には、この3個抽出の確率式を適用しません。
 
 <figure id="m04" class="rf-math-figure" markdown="0"><figcaption>目的Aが4個、不要Xが1個</figcaption><div class="rf-math-branches"><div><strong>成功4通り</strong><br>A₁A₂A₃・A₁A₂A₄・A₁A₃A₄・A₂A₃A₄</div><div><strong>失敗6通り</strong><br>A₁A₂X・A₁A₃X・A₁A₄X・A₂A₃X・A₂A₄X・A₃A₄X</div></div><p>4 ÷ 10 = 40%。Aは同種でも別々の候補です。</p></figure>
 

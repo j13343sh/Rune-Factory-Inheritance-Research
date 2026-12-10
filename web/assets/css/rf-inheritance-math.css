@@ -1,0 +1,54 @@
+.rf-math-figure, .rf-math-details {
+  margin: 1rem 0;
+  padding: clamp(.75rem, 3vw, 1.25rem);
+  border: 1px solid var(--rule, #bccdbf);
+  background: #f4f7f2;
+  overflow-wrap: anywhere;
+}
+
+.rf-math-figure figcaption, .rf-math-details summary { font-weight: 700; }
+.rf-math-details summary { cursor: pointer; }
+
+.rf-math-flow {
+  display: grid;
+  gap: .5rem;
+  padding-inline-start: 1.4rem;
+}
+
+.rf-math-branches {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .5rem;
+  margin: .5rem 0;
+}
+
+.rf-math-branches > div {
+  padding: .65rem;
+  border: 1px solid #bccdbf;
+  background: white;
+}
+
+.rf-math-bars {
+  display: grid;
+  gap: .4rem;
+  list-style: none;
+  padding: 0;
+}
+.rf-math-track { display: block; background: #d9e4d7; }
+.rf-math-track i { display: block; height: .55rem; background: #24543e; }
+
+.rf-math-chart {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: .4rem;
+  max-width: 42rem;
+  align-items: stretch;
+  margin-top: .5rem;
+}
+.rf-math-chart > span {
+  display: grid;
+  align-content: space-between;
+  font-size: .8rem;
+  text-align: end;
+}
+.rf-math-chart > svg { display: block; width: 100%; height: auto; }

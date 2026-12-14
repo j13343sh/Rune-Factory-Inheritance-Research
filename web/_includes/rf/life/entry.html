@@ -1,0 +1,18 @@
+{% if page.life_work == 'rf4sp' %}
+  {% assign other = 'rf5' %}
+{% else %}
+  {% assign other = 'rf4sp' %}
+{% endif %}
+<div class="rf-life">
+  <nav class="life-entry" aria-label="使い方から選ぶ">
+    <a class="button-link" href="#resident">住民から探す</a>
+    <a class="button-link secondary" href="#daily-plan">今日の計画を立てる</a>
+    <a class="button-link secondary" href="#catalog">素材・器具を調べる</a>
+  </nav>
+  <p class="life-links">
+    <a href="#daily">日課の工夫</a> ·
+    <a href="#life-supply">素材調達と在庫管理</a> ·
+    <a href="{{ '/guides/' | append: page.life_work | append: '-expansion.html' | relative_url }}">開発・施設拡張</a> ·
+    <a href="{{ '/guides/friendship-' | append: other | append: '.html' | relative_url }}">{{ other | upcase }}の好感度攻略</a>
+  </p>
+</div>

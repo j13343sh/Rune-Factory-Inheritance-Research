@@ -137,6 +137,7 @@
   title: RF4SP 効率的な好感度の上げ方｜住民別プレゼントと毎日の日課
   section: other
   related:
+  - rf4sp-expansion
   - shop-inventory-calculator
   - triple-gift
   - crop-display
@@ -148,42 +149,28 @@
   summary: 21住民のプレゼント早見表と、材料費や料理の手間を抑える毎日の好感度上げ。
   scope: 日課用の品とゲーム内の普通判定は別です。名称・分類・例示材料数の要確認点を併記しています。
   outline:
-  - id: 全対象住民の早見表
-    title: 全対象住民の早見表
+  - id: resident
+    title: 住民別の贈り物
     level: L2 条件・実践
-  - id: 材料の優先度
-    title: 材料の優先度
+  - id: daily-plan
+    title: 今日の贈答・製作計画
     level: L2 条件・実践
-  - id: 共通素材で料理を回す
-    title: 共通素材で料理を回す
+  - id: daily
+    title: 日課の工夫
     level: L2 条件・実践
-  - id: 3つの日課ルート
-    title: 3つの日課ルート
+  - id: life-supply
+    title: 素材調達と在庫管理
     level: L2 条件・実践
-  - id: ホットチョコレートとだんご
-    title: ホットチョコレートとだんご
+  - id: catalog
+    title: 素材・器具の早見表
     level: L2 条件・実践
-  - id: アーサーの店と買い置き
-    title: アーサーの店と買い置き
-    level: L2 条件・実践
-  - id: カブの種を使う利点
-    title: カブの種を使う利点
-    level: L2 条件・実践
-  - id: ゲストキャラクターの扱い
-    title: ゲストキャラクターの扱い
-    level: L2 条件・実践
-  - id: 名称分類の読み方
-    title: 名称・分類の読み方
-    level: L2 条件・実践
-  - id: 出典と確認範囲
-    title: 出典と確認範囲
-    level: L4 根拠・限界
   public: true
   category: friendship
 - slug: friendship-rf5
   title: RF5 効率的な好感度の上げ方｜住民別プレゼントと毎日の日課
   section: other
   related:
+  - rf5-expansion
   - shop-inventory-calculator
   - triple-gift
   - crop-display
@@ -194,36 +181,21 @@
   summary: 住民別プレゼント、一日分の材料数、まとめ料理を活用して毎日の好感度上げを効率化。
   scope: 日課用の品とゲーム内の普通判定は別です。名称・分類・例示材料数の要確認点を併記しています。
   outline:
-  - id: 住民とギフトを探す
-    title: 住民とギフトを探す
+  - id: resident
+    title: 住民別の贈り物
     level: L2 条件・実践
-  - id: 素材別の日課ギフト
-    title: 素材別の日課ギフト
+  - id: daily-plan
+    title: 今日の贈答・製作計画
     level: L2 条件・実践
-  - id: 代替プレゼント
-    title: 代替プレゼント
+  - id: daily
+    title: 日課の工夫
     level: L2 条件・実践
-  - id: 大好物の一覧
-    title: 大好物の一覧
-    level: L2 条件・実践
-  - id: 原稿の一日分材料数
-    title: ルート別の一日分材料数
-    level: L2 条件・実践
-  - id: まとめ料理のルート
-    title: まとめ料理のルート
-    level: L2 条件・実践
-  - id: 一緒に料理を活用する
-    title: 一緒に料理を活用する
-    level: L2 条件・実践
-  - id: 鉱石装備品の贈答と調達
-    title: 鉱石・装備品の贈答と調達
-    level: L2 条件・実践
-  - id: 素材調達と在庫管理
+  - id: life-supply
     title: 素材調達と在庫管理
     level: L2 条件・実践
-  - id: 出典と確認範囲
-    title: 出典と確認範囲
-    level: L4 根拠・限界
+  - id: catalog
+    title: 素材・器具の早見表
+    level: L2 条件・実践
   public: true
   category: friendship
 - slug: equipment-inheritance-guide
@@ -1525,3 +1497,43 @@
   public: true
   tool: true
   category: equipment
+- slug: rf4sp-expansion
+  title: RF4SP｜開発・施設拡張
+  section: other
+  works:
+  - RF4SP
+  status: candidate
+  public: true
+  category: resources
+  summary: 解放済みの段階を選び、施設拡張・開発に必要な資源の残りを確認できます。
+  scope: 資金・ポイント・木材・石材を作品ごとに集計。進捗はブラウザ内に保存します。
+  related:
+  - friendship-rf4sp
+  - rf5-expansion
+  outline:
+  - id: scope-resources
+    title: 残必要資源
+    level: L2 条件・実践
+  - id: 集計範囲と留保
+    title: 集計範囲と留保
+    level: L4 根拠・限界
+- slug: rf5-expansion
+  title: RF5｜開発・施設拡張
+  section: other
+  works:
+  - RF5
+  status: candidate
+  public: true
+  category: resources
+  summary: 解放済みの段階を選び、施設拡張・開発に必要な資源の残りを確認できます。
+  scope: 資金・ポイント・木材・石材を作品ごとに集計。進捗はブラウザ内に保存します。
+  related:
+  - friendship-rf5
+  - rf4sp-expansion
+  outline:
+  - id: scope-resources
+    title: 残必要資源
+    level: L2 条件・実践
+  - id: 集計範囲と留保
+    title: 集計範囲と留保
+    level: L4 根拠・限界

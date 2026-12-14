@@ -1,0 +1,262 @@
+.rf-life-friendship { --green: var(--forest); --ground: var(--paper); --line: var(--rule); }
+.rf-life-friendship h2, .rf-life-friendship h3 { font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif;line-height:1.25 }
+.rf-life-friendship h2 { font-size:clamp(1.55rem,4vw,2.6rem) }
+.rf-life-friendship h3 { margin-top:2rem }
+.rf-life-friendship .jump { display:flex;gap:.5rem 1.25rem;flex-wrap:wrap }
+.rf-life-friendship section { margin:2.4rem 0;padding:1.1rem 0;border-top:1px solid var(--line) }
+.rf-life-friendship .scroll { overflow:auto;max-width:100%;margin:.65rem 0 1rem }
+.rf-life-friendship table { border-collapse:collapse;width:100%;min-width:37rem;font-variant-numeric:tabular-nums }
+.rf-life-friendship th, .rf-life-friendship td { text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:.5rem .7rem }
+.rf-life-friendship thead { background:var(--warm) }
+.rf-life-friendship tbody th { font-weight:650 }
+.rf-life-friendship td { overflow-wrap:anywhere }
+.rf-life-friendship .line { display:block }
+.rf-life-friendship .chip { display:inline-block;margin:.12em .3em .12em 0;border-bottom:1px solid var(--line);white-space:nowrap }
+.rf-life-friendship .group { display:block }
+.rf-life-friendship .group b { display:inline-block;margin-right:.4rem }
+.rf-life-friendship .note { background:var(--warm);padding:.55rem .9rem;border-left:3px solid var(--green) }
+.rf-life-friendship .picker { display:inline-block;vertical-align:top;min-width:9rem;margin-right:.7rem }
+.rf-life-friendship .picker summary { border:1px solid var(--line);padding:.3rem .55rem }
+.rf-life-friendship .picker [data-count] { font-weight:400;font-size:.82rem }
+.rf-life-friendship .picker button { font:inherit;margin-top:.35rem }
+.rf-life-friendship .optionlist { max-height:12rem;overflow:auto;border:1px solid var(--line);padding:.2rem .45rem }
+.rf-life-friendship .optionlist label { display:block;margin:0;min-height:1.8rem }
+.rf-life-friendship details { margin:.45rem 0;border-block-end:1px solid var(--line);padding:.55rem 0 }
+.rf-life-friendship summary { cursor:pointer;font-weight:700 }
+.rf-life-friendship input, .rf-life-friendship select { font:inherit;max-width:100%;color:inherit }
+.rf-life-friendship label { display:inline-block;margin:.3rem .7rem .3rem 0 }
+.rf-life-friendship :focus-visible { outline:3px solid #925c18;outline-offset:2px }
+.rf-life-friendship .totals { display:flex;flex-wrap:wrap;gap:.7rem 2rem }
+.rf-life-friendship .totals div { min-width:8rem }
+.rf-life-friendship .totals dt { font-size:.86rem }
+.rf-life-friendship .totals dd { margin:0;font-size:1.35rem;font-weight:700 }
+.rf-life-friendship [hidden] { display:none!important }
+.rf-life-friendship .filter>span { margin-left:.5em;font-size:.9rem }
+@media(max-width:640px) {
+  .rf-life-friendship table.compact { min-width:0 }
+  .rf-life-friendship table.compact thead { position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden }
+  .rf-life-friendship table.compact tr { display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line);padding:.45rem 0 }
+  .rf-life-friendship table.compact th, .rf-life-friendship table.compact td { display:block;border:0;padding:.15rem .3rem }
+  .rf-life-friendship table.compact tbody th { grid-column:1/-1 }
+  .rf-life-friendship table.compact td::before { content:attr(data-label);display:block;font-size:.75rem;color:#3d5948 }
+  .rf-life-friendship table.compact td.empty { display:none }
+}
+.rf-life-friendship .picker { vertical-align:top }
+.rf-life-friendship .picker label, .rf-life-friendship .chip { white-space:nowrap }
+.rf-life-friendship .gift-filter table.compact tbody th, .rf-life-friendship .catalog table.compact tbody th { white-space:nowrap }
+.rf-life-friendship .gift-filter table th:first-child { min-width:6em }
+.rf-life-friendship .gift-filter table td:nth-child(-n+4) { min-width:8em }
+.rf-life-friendship .catalog section { margin:1.2rem 0;padding:.7rem 0 }
+.rf-life-friendship .catalog h3 { margin:.1rem 0 }
+.rf-life-friendship .catalog .scope { color:#536254;font-size:.9rem }
+.rf-life-friendship .catalog .filterbar { position:relative;display:flex;flex-wrap:wrap;gap:.65rem }
+.rf-life-friendship .catalog select { width:min(13rem,100%) }
+.rf-life-friendship .catalog table.compact td { vertical-align:top }
+.rf-life-friendship .asset-nav { line-height:1.8 }
+.rf-life-friendship .ledger-tools { padding:.8rem 0;display:flex;flex-wrap:wrap;align-items:center;gap:.8rem }
+.rf-life-friendship .ledger-tools button { font:inherit }
+.rf-life-friendship .ledger { padding:.6rem 0;border-top:2px solid var(--green) }
+.rf-life-friendship .ledger .node { border-top:1px solid var(--line);padding:.7rem 0 }
+.rf-life-friendship .ledger .category>.node { margin-left:clamp(.25rem,2vw,1.3rem) }
+.rf-life-friendship .ledger summary { padding:.3rem 0 }
+.rf-life-friendship .node-head { display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap }
+.rf-life-friendship .node-head label { margin:0;font-weight:650 }
+.rf-life-friendship .node-head .status { font-size:.82rem;color:#415348 }
+.rf-life-friendship .money { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.4rem;margin:.45rem 0 .1rem;max-width:44rem;background:var(--warm);padding:.45rem .55rem }
+.rf-life-friendship .money>div { min-width:0 }
+.rf-life-friendship .money dt { margin:0;font-size:.75rem }
+.rf-life-friendship .money dd { margin:0;font-size:.92rem;font-variant-numeric:tabular-nums;white-space:nowrap }
+.rf-life-friendship .money dd strong { display:block;font-size:1.02rem }
+.rf-life-friendship .money del { text-decoration:none;color:#536254;font-size:.78rem }
+.rf-life-friendship .stage-table { min-width:32rem }
+.rf-life-friendship .stage-table input { width:1.1rem;height:1.1rem }
+.rf-life-friendship .stage-table td.amount, .rf-life-friendship .stage-table th.amount { text-align:right;white-space:nowrap }
+.rf-life-friendship .stage-table .cum { display:block;font-size:.76rem;color:#536254 }
+.rf-life-friendship .stage-table tr[data-done=true] { background:var(--warm) }
+.rf-life-friendship .stage-table .effect { min-width:9rem }
+.rf-life-friendship .fine { font-size:.84rem;color:#435347 }
+.rf-life-friendship .splitmark { font-size:.75rem;color:#435347 }
+.rf-life-friendship .scope-text { max-width:68ch }
+.rf-life-friendship button { cursor:pointer }
+.rf-life-friendship .pick-categories { max-width:100% }
+.rf-life-friendship table caption { text-align:left;font-weight:650;margin:.2rem 0 }
+@media(max-width:640px) {
+  .rf-life-friendship .gift-filter table.compact td:nth-child(-n+4) { min-width:0 }
+  .rf-life-friendship .optionlist { max-width:calc(100vw - 4rem) }
+  .rf-life-friendship .stage-table { min-width:0!important;display:block }
+  .rf-life-friendship .stage-table thead { position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden }
+  .rf-life-friendship .stage-table tbody { display:block }
+  .rf-life-friendship .stage-table tr { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line);padding:.4rem 0 }
+  .rf-life-friendship .stage-table th, .rf-life-friendship .stage-table td { border:0;padding:.12rem .3rem }
+  .rf-life-friendship .stage-table tbody th:first-child, .rf-life-friendship .stage-table .effect { grid-column:1/-1 }
+  .rf-life-friendship .stage-table td.amount { text-align:left }
+  .rf-life-friendship .stage-table td.amount::before { content:attr(data-label);display:block;font-size:.74rem;color:#415348 }
+  .rf-life-friendship .stage-table .cum { font-size:.69rem }
+}
+.rf-life-friendship .heritage { margin:.85rem 0 }
+.rf-life-friendship .heritage summary { font-weight:650;cursor:pointer }
+.rf-life-friendship .route-choice { border-inline-start:3px solid #6c8268;padding-inline-start:1rem;margin-block:1.3rem }
+.rf-life-friendship .heritage .scroll th { overflow-wrap:anywhere }
+.rf-life-friendship .heritage .scroll td { min-width:4.5rem }
+.rf-life-friendship .daily-editorial { margin:1.4rem 0 2rem;max-width:54rem }
+.rf-life-friendship .daily-demo { margin:1rem 0 }
+.rf-life-friendship .daily-demo video { display:block;width:100%;max-width:48rem;height:auto;background:#233a31 }
+.rf-life-friendship .daily-demo figcaption { margin-top:.4rem;font-size:.92rem }
+.rf-life-friendship .rf-item-subtotal { white-space:nowrap;margin-inline-start:.3rem }
+.rf-life-friendship .rf-category-subtotal { white-space:normal!important;text-align:right }
+.rf-life-friendship .rf-supply-category { min-width:0 }
+.rf-life-friendship #procurement-list { display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:.15rem 1.3rem;align-items:start }
+.rf-life-friendship #daily-plan .rf-supply-row { padding:.5rem 0 }
+.rf-life-friendship .rf-supply-row summary { font-weight:600 }
+.rf-life-friendship .rf-supply-row p, .rf-life-friendship .rf-supply-row ul { margin:.35rem 0 }
+.rf-life-friendship .rf-supply-row ul { padding-inline-start:1.2rem }
+.rf-life-friendship .rf-purchase-fields { display:flex;gap:.3rem .7rem;flex-wrap:wrap;align-items:flex-end }
+.rf-life-friendship .rf-purchase-fields label { display:grid!important;gap:.15rem!important;margin:0!important;font-size:.9rem!important }
+.rf-life-friendship .rf-purchase-fields label[hidden] { display:none!important }
+.rf-life-friendship .rf-purchase-fields input, .rf-life-friendship .rf-purchase-fields select { min-height:2rem;max-width:100% }
+.rf-life-friendship .rf-tool-plan { display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.75rem 1.5rem }
+.rf-life-friendship .rf-tool { border-block-start:1px solid #abb9a6;padding:.3rem 0 }
+.rf-life-friendship .rf-tool h4 { margin:.15rem 0;display:flex;justify-content:space-between;gap:.6rem }
+.rf-life-friendship .rf-tool ul { list-style:none;padding:0;margin:0 }
+.rf-life-friendship .rf-tool li { display:flex;justify-content:space-between;gap:.7rem;border-block-end:1px solid #d8ddd2;padding:.15rem 0 }
+.rf-life-friendship .rf-tool li strong, .rf-life-friendship .rf-tool h4 span, .rf-life-friendship .rf-supply-count { white-space:nowrap;font-variant-numeric:tabular-nums }
+.rf-life-friendship #daily-plan .rf-tool details, .rf-life-friendship #daily-plan .rf-supply-row { background:transparent;border-block-end:1px solid #d8ddd2;margin:0 }
+.rf-life-friendship #daily-plan .rf-supply-row { padding:.4rem 0 }
+.rf-life-friendship .rf-supply-row summary { cursor:pointer }
+.rf-life-friendship .rf-supply-row label { display:inline-flex;gap:.4rem;align-items:center;flex-wrap:wrap;margin:.3rem .7rem .3rem 0 }
+.rf-life-friendship .rf-supply-row label[hidden] { display:none }
+.rf-life-friendship .rf-supply-row input { font:inherit;width:7rem }
+.rf-life-friendship .rf-supply-row select { max-width:100% }
+.rf-life-friendship #procurement-total { font-weight:700 }
+.rf-life-friendship .r3-scroll { overflow:auto;max-width:100% }
+.rf-life-friendship .r3-scroll th, .rf-life-friendship .r3-scroll td { white-space:nowrap }
+.rf-life-friendship #daily-plan { border-top:2px solid #496a55;padding-top:12px;margin-bottom:40px }
+.rf-life-friendship #gift-choices { display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:.4rem }
+.rf-life-friendship #gift-choices fieldset { min-width:0;margin:0;border:1px solid #c9cfc0;padding:.45rem .6rem }
+.rf-life-friendship #gift-choices label { display:inline-flex;align-items:center;gap:.3rem;margin-inline-end:.6rem;min-height:34px }
+.rf-life-friendship #daily-plan details { margin-block:.75rem;padding:.5rem;background:#edf0e6 }
+.rf-life-friendship #daily-plan label, .rf-life-friendship #daily-plan button, .rf-life-friendship #daily-plan select { font:inherit }
+.rf-life-friendship .group b[data-count]::after { content:attr(data-count);font-weight:400 }
+.rf-life-expansion { --green: var(--forest); --ground: var(--paper); --line: var(--rule); }
+.rf-life-expansion h2, .rf-life-expansion h3 { font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif;line-height:1.25 }
+.rf-life-expansion h2 { font-size:clamp(1.55rem,4vw,2.6rem) }
+.rf-life-expansion h3 { margin-top:2rem }
+.rf-life-expansion .jump { display:flex;gap:.5rem 1.25rem;flex-wrap:wrap }
+.rf-life-expansion section { margin:2.4rem 0;padding:1.1rem 0;border-top:1px solid var(--line) }
+.rf-life-expansion .scroll { overflow:auto;max-width:100%;margin:.65rem 0 1rem }
+.rf-life-expansion table { border-collapse:collapse;width:100%;min-width:37rem;font-variant-numeric:tabular-nums }
+.rf-life-expansion th, .rf-life-expansion td { text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:.5rem .7rem }
+.rf-life-expansion thead { background:var(--warm) }
+.rf-life-expansion tbody th { font-weight:650 }
+.rf-life-expansion td { overflow-wrap:anywhere }
+.rf-life-expansion .line { display:block }
+.rf-life-expansion .chip { display:inline-block;margin:.12em .3em .12em 0;border-bottom:1px solid var(--line);white-space:nowrap }
+.rf-life-expansion .group { display:block }
+.rf-life-expansion .group b { display:inline-block;margin-right:.4rem }
+.rf-life-expansion .note { background:var(--warm);padding:.55rem .9rem;border-left:3px solid var(--green) }
+.rf-life-expansion .picker { display:inline-block;vertical-align:top;min-width:9rem;margin-right:.7rem }
+.rf-life-expansion .picker summary { border:1px solid var(--line);padding:.3rem .55rem }
+.rf-life-expansion .picker [data-count] { font-weight:400;font-size:.82rem }
+.rf-life-expansion .picker button { font:inherit;margin-top:.35rem }
+.rf-life-expansion .optionlist { max-height:12rem;overflow:auto;border:1px solid var(--line);padding:.2rem .45rem }
+.rf-life-expansion .optionlist label { display:block;margin:0;min-height:1.8rem }
+.rf-life-expansion details { margin:.45rem 0;border-block-end:1px solid var(--line);padding:.55rem 0 }
+.rf-life-expansion summary { cursor:pointer;font-weight:700 }
+.rf-life-expansion input, .rf-life-expansion select { font:inherit;max-width:100%;color:inherit }
+.rf-life-expansion label { display:inline-block;margin:.3rem .7rem .3rem 0 }
+.rf-life-expansion :focus-visible { outline:3px solid #925c18;outline-offset:2px }
+.rf-life-expansion .totals { display:flex;flex-wrap:wrap;gap:.7rem 2rem }
+.rf-life-expansion .totals div { min-width:8rem }
+.rf-life-expansion .totals dt { font-size:.86rem }
+.rf-life-expansion .totals dd { margin:0;font-size:1.35rem;font-weight:700 }
+.rf-life-expansion [hidden] { display:none!important }
+.rf-life-expansion .filter>span { margin-left:.5em;font-size:.9rem }
+@media(max-width:640px) {
+  .rf-life-expansion table.compact { min-width:0 }
+  .rf-life-expansion table.compact thead { position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden }
+  .rf-life-expansion table.compact tr { display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line);padding:.45rem 0 }
+  .rf-life-expansion table.compact th, .rf-life-expansion table.compact td { display:block;border:0;padding:.15rem .3rem }
+  .rf-life-expansion table.compact tbody th { grid-column:1/-1 }
+  .rf-life-expansion table.compact td::before { content:attr(data-label);display:block;font-size:.75rem;color:#3d5948 }
+  .rf-life-expansion table.compact td.empty { display:none }
+}
+.rf-life-expansion .picker { vertical-align:top }
+.rf-life-expansion .picker label, .rf-life-expansion .chip { white-space:nowrap }
+.rf-life-expansion .gift-filter table.compact tbody th, .rf-life-expansion .catalog table.compact tbody th { white-space:nowrap }
+.rf-life-expansion .gift-filter table th:first-child { min-width:6em }
+.rf-life-expansion .gift-filter table td:nth-child(-n+4) { min-width:8em }
+.rf-life-expansion .catalog section { margin:1.2rem 0;padding:.7rem 0 }
+.rf-life-expansion .catalog h3 { margin:.1rem 0 }
+.rf-life-expansion .catalog .scope { color:#536254;font-size:.9rem }
+.rf-life-expansion .catalog .filterbar { position:relative;display:flex;flex-wrap:wrap;gap:.65rem }
+.rf-life-expansion .catalog select { width:min(13rem,100%) }
+.rf-life-expansion .catalog table.compact td { vertical-align:top }
+.rf-life-expansion .asset-nav { line-height:1.8 }
+.rf-life-expansion .ledger-tools { padding:.8rem 0;display:flex;flex-wrap:wrap;align-items:center;gap:.8rem }
+.rf-life-expansion .ledger-tools button { font:inherit }
+.rf-life-expansion .ledger { padding:.6rem 0;border-top:2px solid var(--green) }
+.rf-life-expansion .ledger .node { border-top:1px solid var(--line);padding:.7rem 0 }
+.rf-life-expansion .ledger .category>.node { margin-left:clamp(.25rem,2vw,1.3rem) }
+.rf-life-expansion .ledger summary { padding:.3rem 0 }
+.rf-life-expansion .node-head { display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap }
+.rf-life-expansion .node-head label { margin:0;font-weight:650 }
+.rf-life-expansion .node-head .status { font-size:.82rem;color:#415348 }
+.rf-life-expansion .money { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.4rem;margin:.45rem 0 .1rem;max-width:44rem;background:var(--warm);padding:.45rem .55rem }
+.rf-life-expansion .money>div { min-width:0 }
+.rf-life-expansion .money dt { margin:0;font-size:.75rem }
+.rf-life-expansion .money dd { margin:0;font-size:.92rem;font-variant-numeric:tabular-nums;white-space:nowrap }
+.rf-life-expansion .money dd strong { display:block;font-size:1.02rem }
+.rf-life-expansion .money del { text-decoration:none;color:#536254;font-size:.78rem }
+.rf-life-expansion .stage-table { min-width:32rem }
+.rf-life-expansion .stage-table input { width:1.1rem;height:1.1rem }
+.rf-life-expansion .stage-table td.amount, .rf-life-expansion .stage-table th.amount { text-align:right;white-space:nowrap }
+.rf-life-expansion .stage-table .cum { display:block;font-size:.76rem;color:#536254 }
+.rf-life-expansion .stage-table tr[data-done=true] { background:var(--warm) }
+.rf-life-expansion .stage-table .effect { min-width:9rem }
+.rf-life-expansion .fine { font-size:.84rem;color:#435347 }
+.rf-life-expansion .splitmark { font-size:.75rem;color:#435347 }
+.rf-life-expansion .scope-text { max-width:68ch }
+.rf-life-expansion button { cursor:pointer }
+.rf-life-expansion .pick-categories { max-width:100% }
+.rf-life-expansion table caption { text-align:left;font-weight:650;margin:.2rem 0 }
+@media(max-width:640px) {
+  .rf-life-expansion .gift-filter table.compact td:nth-child(-n+4) { min-width:0 }
+  .rf-life-expansion .optionlist { max-width:calc(100vw - 4rem) }
+  .rf-life-expansion .stage-table { min-width:0!important;display:block }
+  .rf-life-expansion .stage-table thead { position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden }
+  .rf-life-expansion .stage-table tbody { display:block }
+  .rf-life-expansion .stage-table tr { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line);padding:.4rem 0 }
+  .rf-life-expansion .stage-table th, .rf-life-expansion .stage-table td { border:0;padding:.12rem .3rem }
+  .rf-life-expansion .stage-table tbody th:first-child, .rf-life-expansion .stage-table .effect { grid-column:1/-1 }
+  .rf-life-expansion .stage-table td.amount { text-align:left }
+  .rf-life-expansion .stage-table td.amount::before { content:attr(data-label);display:block;font-size:.74rem;color:#415348 }
+  .rf-life-expansion .stage-table .cum { font-size:.69rem }
+}
+.rf-life-expansion #scope-resources { background:#e9eee4;border-top:2px solid #496a55;margin-block:1rem;padding:.65rem .85rem }
+.rf-life-expansion #scope-resources h2 { margin:0;font-size:1.15rem }
+.rf-life-expansion .r3-resources { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.45rem;margin:.45rem 0;font-variant-numeric:tabular-nums }
+.rf-life-expansion .r3-resources dd { margin:0 }
+.rf-life-expansion .r3-resources dt { font-size:.83rem }
+.rf-life-expansion .r3-resources small { display:none }
+.rf-life-expansion.r3-totals .r3-resources small { display:block }
+.rf-life-expansion:not(.r3-totals) [data-total] { display:none }
+.rf-life-expansion #progress>.money { display:none }
+.rf-life-expansion .category>.money, .rf-life-expansion .facility>.money { margin:.25rem 0;gap:.3rem }
+.rf-life-expansion .category>.money>div, .rf-life-expansion .facility>.money>div { padding:.2rem .35rem;background:transparent;border:0 }
+.rf-life-expansion .facility>.money dt, .rf-life-expansion .facility>.money dd { font-size:.83rem }
+.rf-life-expansion [data-total] { text-decoration:none }
+
+.rf-life .life-entry { display: flex; flex-wrap: wrap; gap: .6rem; margin-block: 1rem; }
+.rf-life .life-links { margin-block: 1rem; }
+.rf-life .scroll { max-width: 100%; overflow-x: auto; }
+.rf-life :target { scroll-margin-top: 2rem; }
+.rf-life [hidden] { display: none !important; }
+.rf-life input[type="checkbox"], .rf-life input[type="radio"] { accent-color: var(--forest); }
+.rf-life select { max-width: 100%; }
+.rf-life .daily-demo video { width: 100%; max-width: none; }
+.rf-life .life-total { display: block; text-decoration: none; }
+.rf-life-expansion .facility { min-width: 0; }
+@media (max-width: 640px) {
+  .rf-life .life-entry { display: grid; }
+  .rf-life .life-entry a { justify-content: flex-start; }
+}

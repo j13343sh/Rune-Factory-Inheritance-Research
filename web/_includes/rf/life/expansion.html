@@ -1,0 +1,59 @@
+{% assign ledger = site.data.rf_life_expansion[page.life_work] %}
+{% assign resources = 'G|木材|石材' | split: '|' %}
+{% assign labels = resources | slice: 0, 1 | push: ledger.points | push: '木材' | push: '石材' %}
+{% capture money %}
+<dl class="money">
+  {% for name in labels %}
+  <div><dt>{{ name | escape }}</dt><dd><strong data-rem="{{ forloop.index0 }}"></strong><span class="life-total" data-total="{{ forloop.index0 }}"></span></dd></div>
+  {% endfor %}
+</dl>
+{% endcapture %}
+<p>解放済みの段階を選ぶと、残りの資源を計算します。カテゴリで絞り込んでも、選択した進捗は保持されます。</p>
+<div class="ledger-tools">
+  <label>カテゴリ <select id="category-select"><option value="">すべて</option>{% for category in ledger.categories %}<option>{{ category.name | escape }}</option>{% endfor %}</select></label>
+  <label><input id="show-cost" type="checkbox">総額も表示</label>
+  <button type="button" class="quiet-button" id="reset-all">全進捗リセット</button>
+  <span id="storage" role="status"></span>
+</div>
+<section id="scope-resources" aria-labelledby="remaining-heading">
+  <h2 id="remaining-heading">残必要資源</h2>
+  <dl class="r3-resources" aria-live="polite">
+    {% assign remaining_labels = '資金 G|ポイント pt|木材|石材' | split: '|' %}
+    {% for name in remaining_labels %}<div><dt>{{ name }}</dt><dd><strong></strong><small></small></dd></div>{% endfor %}
+  </dl>
+</section>
+<div class="ledger">
+  <div id="progress" class="node">
+    <div class="node-head"><label><input type="checkbox" data-all> 全体を一括選択・解除</label><span class="status" data-status></span></div>
+    {{ money }}
+    {% for category in ledger.categories %}
+    <section class="node category" data-cat="{{ category.name | escape }}">
+      <div class="node-head"><label><input type="checkbox" data-all> {{ category.name | escape }}</label><span class="status" data-status></span></div>
+      {{ money }}
+      {% for facility in category.facilities %}
+      <div class="node facility">
+        <div class="node-head"><label><input type="checkbox" data-all> {{ facility.name | escape }}</label><span class="status" data-status></span></div>
+        {{ money }}
+        <details>
+          <summary>段階と解放条件</summary>
+          <div class="scroll" tabindex="0" role="region" aria-label="{{ facility.name | escape }}の解放一覧">
+            <table class="stage-table">
+              <thead><tr><th scope="col">解放済み・段階</th>{% for name in labels %}<th scope="col" class="amount">{{ name | escape }}<br><small>段階／累計</small></th>{% endfor %}<th scope="col">効果・確認状態</th></tr></thead>
+              <tbody>
+                {% for stage in facility.stages %}
+                <tr>
+                  <th scope="row"><label><input type="checkbox" aria-label="{{ stage.label | escape }}" data-item="{{ stage.id }}" data-cost="{{ stage.costs | join: ',' }}"> {{ stage.title | escape }}</label></th>
+                  {% for name in labels %}{% assign i = forloop.index0 %}<td class="amount" data-label="{{ name | escape }}">{{ stage.display[i] | escape }}<span class="cum">{{ stage.cumulative[i] | escape }}</span></td>{% endfor %}
+                  <td class="effect">{{ stage.effect | escape }}<br><small>{{ stage.note | escape }}</small></td>
+                </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+      {% endfor %}
+    </section>
+    {% endfor %}
+  </div>
+</div>

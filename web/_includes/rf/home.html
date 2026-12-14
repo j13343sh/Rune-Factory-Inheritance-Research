@@ -1,63 +1,35 @@
-<header class="hero rf34-purpose">
-  <p class="eyebrow">RUNE FACTORY · INDEPENDENT RESEARCH</p>
-  <h1 id="ルーンファクトリー装備継承研究">欲しい効果を、<br class="mobile-break">狙って継ぐ。</h1>
-  <p class="hero-lead">好きな装備を、好きな性能で。</p>
-  <h2 id="何のための研究か">何のための研究か</h2>
-  <p class="rf34-purpose-short">
-    お気に入りの武器やキャラクターらしい装備を、実戦でも使える性能に。装備継承を研究し、ロールプレイと性能の両立、製作負担の軽減を目指します。
-  </p>
-  <div class="rf34-purpose-full">
-    <p>
-      お気に入りの武器を最後まで使いたい。住民の初期武器を活かしたい。キャラクターの性格・職業・背景に合った装備を作りたい。
-    </p>
-    <p>
-      本研究の目的は、単に最強装備を作ることではありません。ロールプレイ・外見・性能を両立し、思い描いた装備を現実的な負担で実現できるようにすることです。
-    </p>
-    <p>
-      実機検証・統計分析・数学モデルを通じて装備継承の仕組みを理解し、不要なリセマラや素材消費を減らす製法を研究しています。
-    </p>
-  </div>
-  <p class="rf34-purpose-scope">
-    現在はRF4SP・RF5を研究対象とし、将来的にはRF6以降も視野に入れています。
-  </p>
-  <p class="small rf34-purpose-full">
-    観測したこと、説明モデル、未解決の問いを分けて掲載しています。作品間の仕様の共通性は個別に検証します。
-  </p>
-  <details class="rf34-purpose-details">
-    <summary>研究の原点・方法と証拠の読み方</summary>
-    <p>
-      お気に入りの武器を最後まで使いたい。住民の初期武器を活かしたい。キャラクターの性格・職業・背景に合った装備を作りたい。
-    </p>
-    <p>
-      本研究の目的は、単に最強装備を作ることではありません。ロールプレイ・外見・性能を両立し、思い描いた装備を現実的な負担で実現できるようにすることです。
-    </p>
-    <p>
-      実機検証・統計分析・数学モデルを通じて装備継承の仕組みを理解し、不要なリセマラや素材消費を減らす製法を研究しています。
-    </p>
-    <p class="small">
-      観測したこと、説明モデル、未解決の問いを分けて掲載しています。作品間の仕様の共通性は個別に検証します。
-    </p>
-  </details>
+<header class="d-hero" aria-labelledby="ルーンファクトリー装備継承研究">
+  <p class="d-kicker">RUNE FACTORY · INDEPENDENT RESEARCH</p>
+  <h1 id="ルーンファクトリー装備継承研究">欲しい効果を、<br class="d-break">狙って継ぐ。</h1>
+  <p class="d-subtitle">好きな装備を、好きな性能で。</p>
+  <p class="d-thesis" id="何のための研究か">お気に入りの武器や、キャラクターらしい装備を、実戦でも使える性能に。<span class="d-game">ルーンファクトリー4SP・5</span>の装備継承を実機で確かめ、無理なく作れる方法を探ります。</p>
+  <nav class="d-jump" aria-label="このページの案内">
+    <a href="#work-entry">作品から探す</a>
+    <a href="#d-fast-title">目的から探す</a>
+    <a href="#field-trials">研究展示へ</a>
+    <a href="#daily-play">暮らし・攻略</a>
+  </nav>
 </header>
-<section class="rf34-core-entry" aria-labelledby="rf34-core-title">
+
+<section class="rf34-core-entry d-core" aria-labelledby="rf34-core-title">
   <div class="section-heading">
     <p class="eyebrow">CORE / 研究と実践</p>
     <h2 id="rf34-core-title">装備継承を、確かめて使う。</h2>
   </div>
   <div class="rf34-core-grid">
     <a class="rf34-core-card" href="{{ '/fields/research.html' | relative_url }}">
-      <span class="eyebrow">検証から読む</span>
+      <span class="eyebrow">観測から、仕組みへ</span>
       <h3>検証・研究</h3>
-      <p>実機記録、統計分析、説明モデル。確かめたことと未解決の問いを読む。</p>
+      <p>実機記録、統計分析、説明モデル。観測と未解決の問いを読む。</p>
       <span class="rf34-card-link">
         研究を読む
         <span aria-hidden="true">→</span>
       </span>
     </a>
     <a class="rf34-core-card" href="{{ '/fields/equipment.html' | relative_url }}">
-      <span class="eyebrow">装備を作る</span>
+      <span class="eyebrow">欲しい効果を、製作へ</span>
       <h3>装備継承・製作</h3>
-      <p>候補の出所と製法を整理し、欲しい装備へ。条件に合う作り方を選ぶ。</p>
+      <p>候補の出所と製法を整理し、条件に合う作り方を選ぶ。</p>
       <span class="rf34-card-link">
         製法を選ぶ
         <span aria-hidden="true">→</span>
@@ -65,7 +37,54 @@
     </a>
   </div>
 </section>
-<section class="home-section" aria-labelledby="work-entry">
+
+<section class="d-fast" aria-labelledby="d-fast-title">
+  <h2 id="d-fast-title">いま使いたい情報へ</h2>
+  <div class="d-fast-links">
+    <section class="v-tool-group">
+      <h3>実用ツール</h3>
+      <a href="{{ '/guides/inheritance-diagnosis.html' | relative_url }}#symptoms">
+        <span>
+          <svg class="v-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="10" cy="10" r="6"></circle>
+            <path d="m14 14 6 6"></path>
+          </svg>継承の困りごとを診断</span>
+        <small>8つの困りごとから、次に確認することを探す</small>
+        <b aria-hidden="true">→</b>
+      </a>
+      <a href="{{ '/guides/inheritance-designer.html' | relative_url }}#simulate">
+        <span>
+          <svg class="v-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="5" y="3" width="14" height="18" rx="2"></rect>
+            <path d="M8 7h8M8 11h1m3 0h1m3 0h.1M8 15h1m3 0h1m3 0h.1M8 18h1m3 0h1m3 0h.1"></path>
+          </svg>シミュレーターで試す</span>
+        <small>投入前に、残り得る候補と枠を確認</small>
+        <b aria-hidden="true">→</b>
+      </a>
+    </section>
+    <section class="v-tool-group">
+      <h3>攻略・製作案内</h3>
+      <a href="{{ '/guides/practical-equipment.html' | relative_url }}">
+        <span>
+          <svg class="v-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3 20 6v5c0 5-3 8-8 10-5-2-8-5-8-10V6z"></path>
+          </svg>装備を選ぶ</span>
+        <small>用途に合う靴・アクセサリーを探す</small>
+        <b aria-hidden="true">→</b>
+      </a>
+      <a href="{{ '/guides/equipment-inheritance-guide.html' | relative_url }}">
+        <span>
+          <svg class="v-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 6C9 4 6 4 3 5v13c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1v13"></path>
+          </svg>作り方を学ぶ</span>
+        <small>初めての製作と鑑定を、順番に</small>
+        <b aria-hidden="true">→</b>
+      </a>
+    </section>
+  </div>
+</section>
+
+<section class="home-section d-works" aria-labelledby="work-entry">
   <div class="section-heading">
     <p class="eyebrow">01 / CHOOSE YOUR GAME</p>
     <h2 id="work-entry">遊んでいる作品から</h2>
@@ -85,84 +104,59 @@
       {%- endif -%}
     {%- endfor -%}
   </div>
+  <p class="d-work-notes">靴の特殊効果を継ぐなら、<a href="{{ '/guides/dummy-method.html' | relative_url }}">RF4SPの製法例</a>、<a href="{{ '/guides/rf5-rocket-ghost.html' | relative_url }}#rocket-recipe">RF5のロケットゴースト</a>へ。</p>
 </section>
-<section class="home-section" aria-labelledby="player-problems">
+
+<section class="home-section d-study" aria-labelledby="player-problems">
   <div class="section-heading">
-    <p class="eyebrow">02 / START WITH A QUESTION</p>
-    <h2 id="player-problems">いま、何に困っていますか？</h2>
+    <p class="eyebrow">理解と設計</p>
+    <h2 id="player-problems">仕組みを知り、自分で設計する。</h2>
   </div>
-  <div class="problem-list">
-    <a href="{{ '/guides/inheritance-diagnosis.html' | relative_url }}">
-      <span>装備継承の失敗原因・製法を診断する</span>
-      <small>症状、使える製法、候補数を条件ごとに確認</small>
-      <b aria-hidden="true">→</b>
-    </a>
-    <a href="{{ '/guides/equipment-inheritance-guide.html' | relative_url }}">
-      <span>装備継承を基礎から学ぶ</span>
-      <small>作って鑑定し、レシピを読み解く8ステップ</small>
-      <b aria-hidden="true">→</b>
-    </a>
-    <a href="{{ '/guides/practical-equipment.html' | relative_url }}">
-      <span>欲しい装備を作る</span>
-      <small>用途から靴や属性吸収ブローチの製作例を選ぶ</small>
-      <b aria-hidden="true">→</b>
-    </a>
-    <a href="{{ '/guides/advanced-inheritance-design.html' | relative_url }}">
-      <span>自分で装備を設計する</span>
-      <small>候補、製法、確率と失敗診断の総合リファレンス</small>
-      <b aria-hidden="true">→</b>
-    </a>
-    <a href="{{ '/guides/inheritance-basics.html' | relative_url }}">
-      <span>アレンジに不要な素材が混ざる</span>
-      <small>候補が生まれる仕組みから</small>
-      <b aria-hidden="true">→</b>
-    </a>
-    <a href="{{ '/guides/rf5-rocket-ghost.html' | relative_url }}">
-      <span>靴の特殊効果を引き継ぎたい</span>
-      <small>ロケットゴースト・対応する製法</small>
-      <b aria-hidden="true">→</b>
-    </a>
-    <a href="{{ '/guides/method-comparison.html' | relative_url }}">
-      <span>装備継承のリセマラを減らしたい</span>
-      <small>配置・候補構成・順番の工夫</small>
-      <b aria-hidden="true">→</b>
-    </a>
-    <a href="{{ '/guides/rf4sp-rf5-comparison.html' | relative_url }}">
-      <span>メッシライト継承が成功しない</span>
-      <small>RF4SPとRF5、それぞれの検証へ</small>
-      <b aria-hidden="true">→</b>
-    </a>
-  </div>
-</section>
-<section class="home-section research-feature" aria-labelledby="field-trials">
-  <div>
-    <p class="eyebrow">05 / FIELD EVIDENCE</p>
-    <h2 id="field-trials">
-      4,000回の試行から、
-      <br>
-      見えてきたこと。
-    </h2>
-    <p>
-      RF5の特定条件、各1,000回。
-      <br>
-      観測成功率と、モデルの使える範囲を読みます。
-    </p>
-    <a href="{{ '/guides/rf5-4000-trials.html' | relative_url }}">検証方法・結果・限界を読む →</a>
-  </div>
-  <dl class="trial-numbers">
+  <div class="d-learning">
     <div>
-      <dt>3積み</dt>
-      <dd>25.0<span>%</span></dd>
+      <h3>
+        <svg class="v-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="5" r="2.4"></circle>
+          <circle cx="5" cy="18" r="2.4"></circle>
+          <circle cx="19" cy="18" r="2.4"></circle>
+          <path d="M12 7.4V12H5v3.6M12 12h7v3.6"></path>
+        </svg>候補と効果を理解する</h3>
+      <a href="{{ '/guides/inheritance-basics.html' | relative_url }}">
+        <span>候補が生まれる仕組み</span>
+        <small>素材が混ざる理由を確認</small>
+        <b aria-hidden="true">→</b>
+      </a>
+      <a href="{{ '/guides/rf5-special-effect-inheritance.html' | relative_url }}">
+        <span>RF5の特殊能力継承</span>
+        <small>外見・性能元・装備効果を分けて確認</small>
+        <b aria-hidden="true">→</b>
+      </a>
     </div>
     <div>
-      <dt>6積み</dt>
-      <dd>57.1<span>%</span></dd>
+      <h3>
+        <svg class="v-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="5" r="2.4"></circle>
+          <path d="m10.6 7-7 13m9.8-13 7 13M6.5 14c4 3 7 3 11 0"></path>
+        </svg>自分の装備を設計する</h3>
+      <a href="{{ '/guides/advanced-inheritance-design.html' | relative_url }}">
+        <span>装備継承の総合リファレンス</span>
+        <small>候補、確率、製作負担を見比べる</small>
+        <b aria-hidden="true">→</b>
+      </a>
+      <a href="{{ '/guides/method-comparison.html' | relative_url }}">
+        <span>3製法の使い分け</span>
+        <small>クッション・ダミー・シャッフル</small>
+        <b aria-hidden="true">→</b>
+      </a>
     </div>
-  </dl>
+  </div>
 </section>
-<section class="home-section diagram-feature" aria-labelledby="try-model">
+
+{% include rf/home-trials.html %}
+
+<section class="home-section diagram-feature d-model" aria-labelledby="try-model">
   <div>
-    <p class="eyebrow">03 / INTERACTIVE MODEL</p>
+    <p class="eyebrow">候補プールを理解する</p>
     <h2 id="try-model">
       3つの枠を取り合う、
       <br>
@@ -196,62 +190,91 @@
     <p class="small">等確率という仮定のモデル値 25%（RF4SPの成功率ではない）</p>
   </div>
 </section>
-<section class="home-section" aria-labelledby="crafting-methods">
-  <div class="section-heading">
-    <p class="eyebrow">04 / THREE APPROACHES</p>
-    <h2 id="crafting-methods">継承を工夫する、3つの製法。</h2>
-  </div>
-  <div class="method-grid">
-    {%- assign methods = 'cushion-method,dummy-method,shuffle-method' | split: ',' -%}
-    {%- for slug in methods -%}
-      {%- assign g = site.data.rf_guides | where: 'slug', slug | first -%}
-      <div class="method-item">
-        <span class="method-number">0{{ forloop.index }}</span>
-        {%- include rf/article-card.html item=g description=true -%}
-      </div>
-    {%- endfor -%}
-  </div>
-  <p>
-    <a href="{{ '/guides/method-comparison.html' | relative_url }}">3製法の使い分けを比較する →</a>
-  </p>
-</section>
-<div class="rf34-support-area" aria-label="関連する攻略">
+
+{% include rf/home-methods.html %}
+
+<div class="rf34-support-area d-support" aria-label="関連する攻略" id="daily-play">
+  <nav class="d-life-jump" aria-label="暮らし・攻略">
+    <a href="#daily-guides">住民の好感度</a>
+    <a href="#expansion-costs">施設の拡張費用</a>
+    <a href="#story-guides">ストーリー・応用攻略</a>
+  </nav>
   <section class="home-section rf34-support-section" aria-labelledby="daily-guides">
     <div class="section-heading">
       <p class="eyebrow">RELATED / DAILY PLAY</p>
-      <h2 id="daily-guides">好感度・毎日の日課。</h2>
+      <h2 id="daily-guides">
+        <svg class="v-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 20 4.8 13C.9 9 3.7 4 7.6 4c1.8 0 3.4 1 4.4 2.4C13 5 14.6 4 16.4 4c3.9 0 6.7 5 2.8 9L12 20z"></path>
+          <path d="m7.6 12 2.9-2.9c.8-.8 1.8-.8 2.5-.1l3.2 3.2"></path>
+        </svg>好感度・毎日の日課。</h2>
     </div>
     <div class="entry-grid">
-      {%- assign others = 'triple-gift,friendship-rf4sp,friendship-rf5' | split: ',' -%}
-      {%- for slug in others -%}
-        {%- assign g = site.data.rf_guides | where: 'slug', slug | first -%}
-        {%- include rf/article-card.html item=g description=true -%}
-      {%- endfor -%}
+      {% assign home_guide = site.data.rf_guides | where: 'slug', 'triple-gift' | first %}
+      {% include rf/article-card.html item=home_guide description=true %}
+      {% assign home_guide = site.data.rf_guides | where: 'slug', 'friendship-rf4sp' | first %}
+      {% include rf/article-card.html item=home_guide description=true %}
+      {% assign home_guide = site.data.rf_guides | where: 'slug', 'friendship-rf5' | first %}
+      {% include rf/article-card.html item=home_guide description=true %}
     </div>
   </section>
   <section class="home-section rf34-support-section">
     <div class="section-heading">
       <p class="eyebrow">LIFE / RESOURCES</p>
-      <h2>生活・資源管理</h2>
+      <h2 id="phase2-resources">
+        <svg class="v-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 21V11m-5 10h10M12 14C6 15 3 11 3 7c5 0 9 2 9 7zm0-3c0-5 3-8 8-8 0 5-3 8-8 8z"></path>
+        </svg>生活・資源管理</h2>
     </div>
-    {%- assign g = site.data.rf_guides | where: 'slug', 'crop-display' | first -%}
-    {%- include rf/article-card.html item=g description=true -%}
-    {%- assign g = site.data.rf_guides | where: 'slug', 'copper-early-rf5' | first -%}
-    {%- include rf/article-card.html item=g description=true -%}
+    {% assign home_guide = site.data.rf_guides | where: 'slug', 'crop-display' | first %}
+      {% include rf/article-card.html item=home_guide description=true %}
+    {% assign home_guide = site.data.rf_guides | where: 'slug', 'copper-early-rf5' | first %}
+      {% include rf/article-card.html item=home_guide description=true %}
     <a href="{{ '/fields/resources.html' | relative_url }}">この分野の記事一覧 →</a>
+    <div class="d-related d-expansion-links">
+      <h3 id="expansion-costs">施設の拡張費用</h3>
+      <div class="v-expansion">
+        <a href="{{ '/guides/rf4sp-expansion.html' | relative_url }}">
+          <span>RF4SPの開発オーダー費用</span>
+          <b aria-hidden="true">→</b>
+        </a>
+        <a href="{{ '/guides/rf5-expansion.html' | relative_url }}">
+          <span>RF5の施設拡張費用</span>
+          <b aria-hidden="true">→</b>
+        </a>
+      </div>
+    </div>
   </section>
   <section class="home-section rf34-support-section">
     <div class="section-heading">
       <p class="eyebrow">ADVANCED PLAY</p>
-      <h2>応用攻略</h2>
+      <h2 id="story-guides">
+        <svg class="v-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="m15.6 8.4-2 5.2-5.2 2 2-5.2z"></path>
+        </svg>応用攻略</h2>
     </div>
-    {%- assign g = site.data.rf_guides | where: 'slug', 'prince-points' | first -%}
-    {%- include rf/article-card.html item=g description=true -%}
+    {% assign home_guide = site.data.rf_guides | where: 'slug', 'prince-points' | first %}
+      {% include rf/article-card.html item=home_guide description=true %}
     <a href="{{ '/fields/advanced.html' | relative_url }}">この分野の記事一覧 →</a>
+    <div class="d-related">
+      <a href="{{ '/guides/rf4sp-early-game.html' | relative_url }}">
+        <span>RF4SPの序盤攻略</span>
+        <b aria-hidden="true">→</b>
+      </a>
+      <a href="{{ '/guides/rune-prana.html' | relative_url }}">
+        <span>ルーンプラーナ攻略</span>
+        <b aria-hidden="true">→</b>
+      </a>
+      <a href="{{ '/guides/rf5-spring-story-clear.html' | relative_url }}">
+        <span>RF5のストーリー攻略例</span>
+        <b aria-hidden="true">→</b>
+      </a>
+    </div>
   </section>
 </div>
-<section class="home-section archive-feature" aria-labelledby="research-sources">
-  <p class="eyebrow">07 / OPEN QUESTIONS</p>
+
+<section class="home-section archive-feature d-close" aria-labelledby="research-sources">
+  <p class="eyebrow">未解決の問い</p>
   <h2 id="research-sources">
     確かめたことの先に、
     <br>

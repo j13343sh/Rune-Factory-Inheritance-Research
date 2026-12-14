@@ -261,11 +261,110 @@
   .rf-life .life-entry a { justify-content: flex-start; }
 }
 
+/* Resident lookup controls and scrollable table. */
+.rf-life-friendship #resident .resident-filters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .5rem;
+  max-width: 28rem;
+}
+.rf-life-friendship #resident .picker {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.rf-life-friendship #resident .picker summary {
+  display: flex;
+  align-items: center;
+  gap: .35rem;
+  min-height: 44px;
+  line-height: 1.3;
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+  background: var(--paper);
+}
+.rf-life-friendship #resident .picker summary::-webkit-details-marker { display: none; }
+.rf-life-friendship #resident .picker summary::after {
+  content: "";
+  margin-inline-start: auto;
+  width: .4em;
+  height: .4em;
+  flex: none;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-.1em) rotate(45deg);
+}
+.rf-life-friendship #resident .picker[open] summary { background: var(--soft); }
+.rf-life-friendship #resident .picker[open] summary::after { transform: translateY(.1em) rotate(225deg); }
+.rf-life-friendship #resident .picker [data-count] { font-size: .78rem; white-space: nowrap; }
+.rf-life-friendship #resident .resident-options {
+  position: absolute;
+  z-index: 5;
+  inset-block-start: calc(100% + .3rem);
+  inset-inline-start: 0;
+  width: min(18rem, calc(100vw - 4rem));
+  padding: .45rem;
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+  background: var(--paper);
+  box-shadow: 0 .4rem 1rem #182d2426;
+}
+.rf-life-friendship #resident .picker:last-child .resident-options { inset-inline: auto 0; }
+.rf-life-friendship #resident :is(.resident-options-actions, .resident-table-tools, .resident-pan) {
+  display: flex;
+  align-items: center;
+  gap: .35rem;
+}
+.rf-life-friendship #resident :is(.resident-options-actions, .resident-table-tools) { justify-content: space-between; }
+.rf-life-friendship #resident .resident-options-actions { margin-block-end: .25rem; }
+.rf-life-friendship #resident :is(.resident-options-actions, .resident-pan) button {
+  margin: 0;
+  min-height: 40px;
+  padding: .25rem .6rem;
+  border: 1px solid var(--line);
+  border-radius: .3rem;
+  background: var(--paper);
+  color: var(--green);
+  font: inherit;
+  font-size: .875rem;
+  cursor: pointer;
+}
+.rf-life-friendship #resident .resident-pan button[aria-disabled="true"] { opacity: .55; cursor: default; }
+.rf-life-friendship #resident .optionlist {
+  max-height: min(14rem, 35dvh);
+  border: 0;
+  padding: .2rem .4rem;
+  overscroll-behavior: contain;
+}
+.rf-life-friendship #resident .optionlist label {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 2.25rem;
+  white-space: normal;
+  cursor: pointer;
+}
+.rf-life-friendship #resident .optionlist input { flex: none; margin: 0; }
+.rf-life-friendship #resident .resident-table-tools { margin-block-end: .4rem; font-size: .9rem; }
+.rf-life-friendship #resident .resident-scroll {
+  position: relative;
+  isolation: isolate;
+  max-height: min(32rem, 62dvh);
+  margin-block-start: .3rem;
+  overflow: auto;
+  scroll-padding-block-start: 3rem;
+  border: 1px solid var(--line);
+}
+
 /* The resident list uses one table layout at every viewport width. */
 .rf-life-friendship #resident .gift-filter table.compact {
   display: table;
   overflow: visible;
-  min-width: 62rem;
+  --resident-notes-width: clamp(12rem, calc(100vw - 10.5rem), 18rem);
+  min-width: calc(44.75rem + var(--resident-notes-width));
+  margin: 0;
   table-layout: fixed;
   border-collapse: separate;
   border-spacing: 0;
@@ -283,19 +382,19 @@
 .rf-life-friendship #resident .gift-filter table.compact :is(th, td) {
   display: table-cell;
   min-width: 0;
-  padding: .5rem .7rem;
+  padding: .4rem .55rem;
   border-block-end: 1px solid var(--line);
   vertical-align: top;
 }
 .rf-life-friendship #resident .gift-filter table.compact td::before {
   content: none;
 }
-.rf-life-friendship #resident .gift-filter table.compact thead th:nth-child(1) { width: 8.5rem; }
+.rf-life-friendship #resident .gift-filter table.compact thead th:nth-child(1) { width: 7.75rem; }
 .rf-life-friendship #resident .gift-filter table.compact thead th:nth-child(2) { width: 10rem; }
 .rf-life-friendship #resident .gift-filter table.compact thead th:nth-child(3) { width: 9rem; }
-.rf-life-friendship #resident .gift-filter table.compact thead th:nth-child(4) { width: 7.5rem; }
-.rf-life-friendship #resident .gift-filter table.compact thead th:nth-child(5) { width: 9rem; }
-.rf-life-friendship #resident .gift-filter table.compact thead th:nth-child(6) { width: 18rem; }
+.rf-life-friendship #resident .gift-filter table.compact thead th:nth-child(4) { width: 7rem; }
+.rf-life-friendship #resident .gift-filter table.compact thead th:nth-child(5) { width: 11rem; }
+.rf-life-friendship #resident .gift-filter table.compact thead th:nth-child(6) { width: var(--resident-notes-width); }
 
 .rf-life-friendship #resident .gift-filter table.compact th:first-child {
   position: sticky;
@@ -305,8 +404,14 @@
   box-shadow: 1px 0 var(--line);
   white-space: nowrap;
 }
-.rf-life-friendship #resident .gift-filter table.compact thead th:first-child {
+.rf-life-friendship #resident .gift-filter table.compact thead th {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
   background: var(--soft);
+}
+.rf-life-friendship #resident .gift-filter table.compact thead th:first-child {
+  z-index: 3;
 }
 .rf-life-friendship #resident .gift-filter table.compact .chip {
   max-width: 100%;

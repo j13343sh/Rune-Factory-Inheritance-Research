@@ -3,6 +3,60 @@
 const scope = document.querySelector('.rf-life-friendship');
 if (!scope) return;
 const values = JSON.parse(scope.querySelector('[data-life-values]').textContent);
+const residentLookup = scope.querySelector('#resident .gift-filter');
+if (residentLookup) {
+  const filters = residentLookup.querySelector('.resident-filters');
+  const viewport = residentLookup.querySelector('.resident-scroll');
+  const pan = residentLookup.querySelector('.resident-pan');
+  const [left, right] = pan.querySelectorAll('button');
+
+  for (const picker of filters.querySelectorAll('.picker')) {
+    const trigger = picker.querySelector('summary');
+    const close = () => {
+      picker.open = false;
+      trigger.focus();
+    };
+    trigger.addEventListener('click', () => {
+      for (const other of filters.querySelectorAll('.picker[open]')) {
+        if (other !== picker) other.open = false;
+      }
+    });
+    picker.querySelector('[data-close-picker]').addEventListener('click', close);
+    picker.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && picker.open) {
+        event.preventDefault();
+        close();
+      }
+    });
+    picker.addEventListener('focusout', event => {
+      if (event.relatedTarget && !picker.contains(event.relatedTarget)) picker.open = false;
+    });
+    document.addEventListener('click', event => {
+      if (picker.open && !picker.contains(event.target)) picker.open = false;
+    });
+  }
+
+  function updatePan() {
+    const limit = viewport.scrollWidth - viewport.clientWidth;
+    pan.hidden = limit <= 1;
+    left.setAttribute('aria-disabled', String(viewport.scrollLeft <= 1));
+    right.setAttribute('aria-disabled', String(viewport.scrollLeft >= limit - 1));
+  }
+  pan.addEventListener('click', event => {
+    const button = event.target.closest('[data-resident-pan]');
+    if (!button || button.getAttribute('aria-disabled') === 'true') return;
+    const pinnedWidth = viewport.querySelector('thead th').offsetWidth;
+    viewport.scrollBy(Number(button.dataset.residentPan) * (viewport.clientWidth - pinnedWidth), 0);
+  });
+  filters.addEventListener('change', () => { viewport.scrollTop = 0; });
+  filters.addEventListener('click', event => {
+    if (event.target.matches('[data-clear]')) viewport.scrollTop = 0;
+  });
+  viewport.addEventListener('scroll', updatePan, { passive: true });
+  new ResizeObserver(updatePan).observe(viewport);
+  updatePan();
+}
+
 scope.querySelectorAll('.filter').forEach(box=>{const input=box.querySelector('input'), rows=[...box.querySelectorAll('tbody tr')];function run(){const q=input.value.trim().normalize('NFKC').toLowerCase();let n=0;for(const r of rows){r.hidden=!r.textContent.normalize('NFKC').toLowerCase().includes(q);if(!r.hidden)n++}box.querySelector('[role=status]').textContent=n+'件'}input.addEventListener('input',run);run()});scope.querySelectorAll('.switch').forEach(select=>{function show(){for(const id of select.value.split('|')){const box=select.parentElement.parentElement;for(const e of box.querySelectorAll('[data-view]'))e.hidden=e.dataset.view!==id}}select.addEventListener('change',show);show()});scope.querySelectorAll('.gift-filter').forEach(box=>{const norm=s=>s.normalize('NFKC').toLowerCase().trim();const rows=[...box.querySelectorAll('tbody tr')];const material=box.dataset.mode==='material';function run(){const resident=[...box.querySelectorAll('[data-resident]:checked')].map(x=>x.value);const gift=[...box.querySelectorAll('[data-gift]:checked')].map(x=>norm(x.value));for(const picker of box.querySelectorAll('.picker')){const n=picker.querySelectorAll('input:checked').length;picker.querySelector('[data-count]').textContent=n?n+'件選択':'すべて'}const ingredient=norm(box.querySelector('[data-ingredient]')?.value||'');let n=0;for(const row of rows){const c=row.cells;const names=material?[...c[2].querySelectorAll('.chip')].map(x=>x.textContent.trim()):[c[0].textContent.trim()];const gifts=material?[c[1].textContent]:[c[1],c[2],c[3]].flatMap(x=>[...x.querySelectorAll('.chip')].map(y=>y.textContent));const ingredients=material?c[0].textContent+' '+c[4].textContent:'';row.hidden=!!((resident.length&&!names.some(x=>resident.includes(x)))||(gift.length&&!gifts.some(x=>gift.includes(norm(x))))||(ingredient&&!norm(ingredients).includes(ingredient)));if(!row.hidden)n++}box.querySelector('[role=status]').textContent=n+'件'}box.addEventListener('input',run);box.addEventListener('change',run);box.addEventListener('click',event=>{if(event.target.matches('[data-clear]')){for(const x of event.target.closest('.picker').querySelectorAll('input:checked'))x.checked=false;run()}});run()});const buy=scope.querySelector('#buy');if(buy){function updateBuy(){const stock=Math.max(0,Math.floor(Number(buy.querySelector('#stock').value)||0));const deficit=Math.max(0,1-stock);const price=Number(buy.querySelector('#gift-choice').value);buy.querySelector('#buy-result').textContent='製作 1個 ／ 材料必要 1個 ／ 購入 '+deficit+'個 ／ 材料購入費 '+deficit*price+' G'}buy.addEventListener('input',updateBuy);buy.querySelector('#gift-choice').addEventListener('change',()=>{buy.querySelector('#stock').value=0;updateBuy()});updateBuy();}const material=scope.querySelector('#material-kind'), tool=scope.querySelector('#utensil-kind'), groups=[...scope.querySelectorAll('.ingredient')];
 function catalog(){let n=0;for(const group of groups){let shown=0;for(const tr of group.querySelectorAll('tbody tr')){tr.hidden=Boolean(tool.value && tool.value!==tr.dataset.tool);if(!tr.hidden)shown++}group.hidden=Boolean(material.value&&material.value!==group.dataset.ingredient)||!shown;if(!group.hidden)n+=shown}scope.querySelector('#catalog-count').textContent=n+'明細';}material.addEventListener('change',catalog);tool.addEventListener('change',catalog);catalog();
 const choice=scope.querySelector('#plan-choice');if(choice){const stock=scope.querySelector('#plan-stock');function prep(){const [food,tool,ingredient,price]=[['だんご','蒸し器','だんご粉',100],['ホットチョコレート','なべ','チョコレート',400]][choice.value];const buy=Math.max(0,1-Math.max(0,Math.floor(Number(stock.value)||0)));for(const group of groups){const sum=group.querySelector('[data-plan-total]');if(sum)sum.textContent=Number(group.dataset.ingredient===ingredient)}scope.querySelector('#plan-output').textContent=ingredient+' 小計1個 ／ '+food+' 1個（'+tool+'） ／ 購入 '+buy+'個・'+price*buy+' G';}choice.addEventListener('change',()=>{stock.value=0;prep()});stock.addEventListener('input',prep);prep();}

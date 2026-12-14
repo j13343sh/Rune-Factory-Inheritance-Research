@@ -86,9 +86,13 @@ lead: 手持ちの防具を強化し、竜骨チャージ杖と属性吸収ブ�
 
 **左岩の破片 → 10倍鉄 → 右岩の破片 → 倍鉄**の順に強化します。防具1個につき素材4個、強化4枠を使います。必要な枠が残り、既存の同素材・倍鉄類による重複や補正が問題にならない防具なら、手持ちの装備を使えます。
 
+<figure class="rp-upgrade"><figcaption>通常強化・4枠</figcaption><ol class="rp-steps" aria-label="通常強化の順序" style="--steps:4"><li><small>1</small><span class="rp-badge" style="--tone:#46745f"><svg width="22" height="22" aria-hidden="true"><use href="{{ '/assets/img/rf-prana-icons.svg' | relative_url }}#rp-left"></use></svg>左岩の破片</span></li><li><small>2</small><span class="rp-badge" style="--tone:#7f6836"><svg width="22" height="22" aria-hidden="true"><use href="{{ '/assets/img/rf-prana-icons.svg' | relative_url }}#rp-ten"></use></svg>10倍鉄</span></li><li><small>3</small><span class="rp-badge" style="--tone:#436b80"><svg width="22" height="22" aria-hidden="true"><use href="{{ '/assets/img/rf-prana-icons.svg' | relative_url }}#rp-right"></use></svg>右岩の破片</span></li><li><small>4</small><span class="rp-badge" style="--tone:#7f6836"><svg width="22" height="22" aria-hidden="true"><use href="{{ '/assets/img/rf-prana-icons.svg' | relative_url }}#rp-double"></use></svg>倍鉄</span></li></ol><div class="rp-pairs"><span>左岩 1＋8＝<strong>9個分</strong></span><span>右岩 1＋2＝<strong>3個分</strong></span></div><p class="rp-equivalent">防御 +1,185 ／ 魔防 +675 <small>素材4個／部位</small></p></figure>
+
 ### 発展構成｜製作時に破片を追加する {#advanced-upgrade}
 
 製作時に左岩の破片2個と右岩の破片1個を追加し、鑑定で3個が実際にアレンジされたことを確認します。その後、基本構成と同じ順で強化します。防具1個につき素材7個、アレンジ3枠、強化4枠を使います。
+
+<figure class="rp-upgrade"><figcaption>製作時のアレンジ・3枠</figcaption><ol class="rp-steps" aria-label="製作時に追加する破片" style="--steps:3"><li><small>1</small><span class="rp-badge" style="--tone:#46745f"><svg width="22" height="22" aria-hidden="true"><use href="{{ '/assets/img/rf-prana-icons.svg' | relative_url }}#rp-left"></use></svg>左岩の破片</span></li><li><small>2</small><span class="rp-badge" style="--tone:#46745f"><svg width="22" height="22" aria-hidden="true"><use href="{{ '/assets/img/rf-prana-icons.svg' | relative_url }}#rp-left"></use></svg>左岩の破片</span></li><li><small>3</small><span class="rp-badge" style="--tone:#436b80"><svg width="22" height="22" aria-hidden="true"><use href="{{ '/assets/img/rf-prana-icons.svg' | relative_url }}#rp-right"></use></svg>右岩の破片</span></li></ol><div class="rp-checkpoint">↓ 鑑定で破片3個の残留を確認 ↓</div><p class="rp-stage-title">通常強化・4枠</p><ol class="rp-steps" aria-label="通常強化の順序" style="--steps:4"><li><small>1</small><span class="rp-badge" style="--tone:#46745f"><svg width="22" height="22" aria-hidden="true"><use href="{{ '/assets/img/rf-prana-icons.svg' | relative_url }}#rp-left"></use></svg>左岩の破片</span></li><li><small>2</small><span class="rp-badge" style="--tone:#7f6836"><svg width="22" height="22" aria-hidden="true"><use href="{{ '/assets/img/rf-prana-icons.svg' | relative_url }}#rp-ten"></use></svg>10倍鉄</span></li><li><small>3</small><span class="rp-badge" style="--tone:#436b80"><svg width="22" height="22" aria-hidden="true"><use href="{{ '/assets/img/rf-prana-icons.svg' | relative_url }}#rp-right"></use></svg>右岩の破片</span></li><li><small>4</small><span class="rp-badge" style="--tone:#7f6836"><svg width="22" height="22" aria-hidden="true"><use href="{{ '/assets/img/rf-prana-icons.svg' | relative_url }}#rp-double"></use></svg>倍鉄</span></li></ol><div class="rp-pairs"><span>左岩 1＋8＝<strong>9個分</strong></span><span>右岩 1＋2＝<strong>3個分</strong></span></div><p class="rp-equivalent"><strong>左岩 2＋9＝11個分 ／ 右岩 1＋3＝4個分</strong><br>防御 +1,460 ／ 魔防 +865 <small>素材7個／部位（基本構成より3個増）</small></p></figure>
 
 レシピの必須枠や他の候補によって、破片3個を残せない場合があります。靴とアクセサリーでは、欲しい特殊能力を引き継ぐ候補と競合します。詰まった部位だけ基本構成で強化する方法でも大きく補えます。候補が競合するときは[アレンジの基本](inheritance-basics.html)と[装備継承シミュレーター](inheritance-designer.html)を参照してください。
 
@@ -105,6 +109,14 @@ lead: 手持ちの防具を強化し、竜骨チャージ杖と属性吸収ブ�
 ## 性能比較と必要素材数 {#upgrade-performance}
 
 素材に由来する理論加算値です。元の防具の性能、盾補正、巨鳥のトサカを含みません。基本構成は左岩9個分と右岩3個分、発展構成はアレンジ分を加えた左岩11個分と右岩4個分です。
+
+<section class="rp-panel" aria-labelledby="rp-calc-name" hidden="" data-icons-url="{{ '/assets/img/rf-prana-icons.svg' | relative_url }}"><h3 id="rp-calc-name">防具を何部位強化する？</h3>
+<form id="rp-calc"><fieldset class="rp-build"><legend>構成</legend><label><input type="radio" name="build" value="basic" checked><span><strong>基本構成</strong><small>手持ちを通常強化 · 4個／部位</small></span></label><label><input type="radio" name="build" value="advanced"><span><strong>発展構成</strong><small>製作時にアレンジ · 7個／部位</small></span></label></fieldset>
+<fieldset class="rp-parts"><legend>強化する部位数</legend><label><input type="radio" name="parts" value="1" checked>1部位</label><label><input type="radio" name="parts" value="2">2部位</label><label><input type="radio" name="parts" value="3">3部位</label><label><input type="radio" name="parts" value="4">4部位</label><label><input type="radio" name="parts" value="5">5部位</label></fieldset></form>
+<p class="rp-note">盾補正前の素材由来の加算値。杖で盾を含む場合は<a href="{{ '/assets/img/rf-prana-icons.svg' | relative_url }}#rp-shield">盾補正の欄</a>へ。</p>
+<div id="rp-values" role="status"></div>
+<p class="rp-note">各抵抗の合計は理論値です。実効値・上限・毒ガス無効化は個別に確認してください。元の防具性能、巨鳥のトサカ、必須レシピ素材、再製作・余剰分は含みません。</p>
+<p class="rp-note"><a href="#material-counts">全構成の必要素材数表へ</a></p></section>
 
 <div class="table-scroll" tabindex="0" role="region" aria-label="防具1個の性能比較" markdown="1">
 
@@ -140,6 +152,7 @@ lead: 手持ちの防具を強化し、竜骨チャージ杖と属性吸収ブ�
 
 
 この早見表は盾補正前の値です。通常の杖カテゴリで盾を含む5部位を強化すると、防御と魔防は、盾以外4部位の100%と盾1部位の50%を足した概算になります。外部資料では盾の抵抗性能は維持されるとされています。端数処理の詳細は未確認です。
+{: #rp-shield }
 
 <div class="table-scroll" tabindex="0" role="region" aria-label="杖使用時、盾を含む5部位の概算" markdown="1">
 
@@ -155,15 +168,58 @@ lead: 手持ちの防具を強化し、竜骨チャージ杖と属性吸収ブ�
 
 ### 必要素材数 {#material-counts}
 
-<div class="table-scroll" tabindex="0" role="region" aria-label="防具数別の必要素材数" markdown="1">
+<p class="rp-table-key">全5部位を横断して比較できます。各セルは <strong class="rp-material-basic">基本</strong>／<strong class="rp-material-advanced">発展</strong> の順。倍鉄類は共通です。</p>
 
-| 防具数 | 左岩・基本／発展 | 右岩・基本／発展 | 10倍鉄 | 倍鉄 |
-| --- | --- | --- | --- | --- |
-| 1 | 1／3 | 1／2 | 1 | 1 |
-| 2 | 2／6 | 2／4 | 2 | 2 |
-| 3 | 3／9 | 3／6 | 3 | 3 |
-| 4 | 4／12 | 4／8 | 4 | 4 |
-| 5 | 5／15 | 5／10 | 5 | 5 |
+<div class="table-scroll rp-material-table" tabindex="0" role="region" aria-label="防具数別の必要素材数">
+
+  <table>
+    <thead>
+      <tr>
+        <th>防具数</th>
+        <th>左岩・基本／発展</th>
+        <th>右岩・基本／発展</th>
+        <th>10倍鉄</th>
+        <th>倍鉄</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td><span class="rp-material-basic">1</span><span aria-hidden="true">／</span><span class="rp-material-advanced">3</span></td>
+        <td><span class="rp-material-basic">1</span><span aria-hidden="true">／</span><span class="rp-material-advanced">2</span></td>
+        <td>1</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td><span class="rp-material-basic">2</span><span aria-hidden="true">／</span><span class="rp-material-advanced">6</span></td>
+        <td><span class="rp-material-basic">2</span><span aria-hidden="true">／</span><span class="rp-material-advanced">4</span></td>
+        <td>2</td>
+        <td>2</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td><span class="rp-material-basic">3</span><span aria-hidden="true">／</span><span class="rp-material-advanced">9</span></td>
+        <td><span class="rp-material-basic">3</span><span aria-hidden="true">／</span><span class="rp-material-advanced">6</span></td>
+        <td>3</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td><span class="rp-material-basic">4</span><span aria-hidden="true">／</span><span class="rp-material-advanced">12</span></td>
+        <td><span class="rp-material-basic">4</span><span aria-hidden="true">／</span><span class="rp-material-advanced">8</span></td>
+        <td>4</td>
+        <td>4</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td><span class="rp-material-basic">5</span><span aria-hidden="true">／</span><span class="rp-material-advanced">15</span></td>
+        <td><span class="rp-material-basic">5</span><span aria-hidden="true">／</span><span class="rp-material-advanced">10</span></td>
+        <td>5</td>
+        <td>5</td>
+      </tr>
+    </tbody>
+  </table>
 
 </div>
 

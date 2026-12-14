@@ -1,0 +1,64 @@
+/* Rune Prana armor planner and crafting diagrams. */
+.rp-upgrade{background:#eef2eb;border-left:3px solid #537969;padding:.8rem 1rem;margin:1rem 0}
+.rp-upgrade figcaption{font-weight:700;color:#24483d}
+.rp-steps{display:grid;grid-template-columns:repeat(var(--steps),minmax(0,1fr));gap:.4rem;list-style:none;padding:0!important;margin:.55rem 0!important}
+.rp-steps li{display:grid;align-content:start;gap:.2rem;min-width:0;padding:.45rem .3rem;background:#fbfaf6;border:1px solid #bdcabe;border-radius:.3rem;text-align:center;line-height:1.35;overflow-wrap:anywhere}
+.rp-steps li:nth-child(even){border-color:#c5ae70}
+.rp-steps small{color:#556c5f}
+.rp-checkpoint{padding:.4rem 0;font-weight:700;color:#305c48}
+.rp-panel{border:1px solid #b9cabe;background:#f0f4ed;padding:clamp(.75rem,3vw,1.25rem);margin:1rem 0;border-radius:.45rem}
+.rp-panel fieldset{border:0;margin:.3rem 0 0;padding:0;min-inline-size:0;display:flex;gap:.35rem;flex-wrap:wrap}
+.rp-panel legend{font-weight:700;color:#24483d}
+.rp-panel label{display:inline-flex;align-items:center;gap:.3rem;min-height:44px;background:white;border:1px solid #cedbd0;padding:.25rem .48rem;border-radius:.35rem}
+.rp-panel label:has(input:checked){background:#dce9dd;border-color:#537969}
+.rp-panel input{accent-color:#24483d}
+.rp-result{display:grid;grid-template-columns:1fr 1fr;gap:.55rem .85rem;margin:.6rem 0}
+.rp-result div{border-top:1px solid #c4d2c6;padding-top:.5rem}
+.rp-result dd{margin:0;font-size:1.35em;font-weight:750;color:#24483d;font-variant-numeric:tabular-nums}
+.rp-panel .rp-note{font-size:.9em;line-height:1.6;margin:.55rem 0}
+.rp-badges{display:flex;flex-wrap:wrap;gap:.2rem .6rem;align-items:center;margin:.2rem 0}
+.rp-badge{white-space:nowrap;display:inline-flex;align-items:center;gap:.2rem;font-size:.9rem;color:#253d32}
+.rp-badge svg{flex:none;color:var(--tone)}
+.rp-build{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))}
+.rp-panel label{position:relative}
+.rp-panel label input{position:absolute;opacity:0;width:1px;height:1px}
+.rp-panel label:has(input:focus-visible){outline:2px solid #765e24;outline-offset:2px}
+.rp-build label{align-items:flex-start;padding:.65rem;line-height:1.4}
+.rp-build label strong,.rp-build label small{display:block}
+.rp-build label strong::before{content:'○ ';color:#375b49}
+.rp-build label:has(input:checked) strong::before{content:'● '}
+.rp-build label small{margin-top:.3rem;color:#43594e}
+.rp-parts label{justify-content:center;flex:1 0 3rem;white-space:nowrap;padding-inline:.2rem}
+.rp-parts label:has(input:checked){font-weight:700;border-width:2px}
+.rp-result-heading{display:flex;justify-content:space-between;align-items:baseline;gap:.4rem;margin-top:.75rem}
+.rp-result-heading b{font-size:1.3em;color:#24483d}
+.rp-resistance{border-block:1px solid #c4d2c6;padding-bottom:.55rem}
+.rp-gauge{margin-top:.5rem;height:.62rem;border-radius:1rem;background:#dce4d9}
+.rp-gauge span{height:100%;display:block;background:#4b755e;border-radius:inherit}
+.rp-scale{display:flex;justify-content:space-between;font-size:.77em;color:#41584d}
+.rp-materials{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem;margin:.4rem 0}
+.rp-materials>div{border-top:1px solid #c4d2c6;padding:.35rem 0}
+.rp-materials dd{margin:0;font-weight:700}
+.rp-steps{gap:.9rem}
+.rp-steps li{position:relative}
+.rp-steps li:not(:last-child)::after{content:'→';position:absolute;inset-inline-end:-.85rem;top:38%;color:#586b5f;line-height:1}
+.rp-steps .rp-badge{display:grid;justify-items:center;white-space:normal;font-size:inherit}
+.rp-steps .rp-badge svg{width:32px;height:32px}
+.rp-pairs{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;text-align:center;font-size:.88em}
+.rp-pairs span{border-top:1px solid #9a854f;padding-top:.35rem}
+.rp-equivalent{border-top:1px solid #89a093;margin:.65rem 0 0!important;padding-top:.45rem}
+.rp-equivalent small{display:block}
+.rp-material-basic,.rp-material-advanced{padding:.12em .22em;font-variant-numeric:tabular-nums}
+.rp-material-basic{background:#e5eee4;color:#24483d}
+.rp-material-advanced{background:#f2ead8;color:#61491e}
+.rp-material-table td{white-space:nowrap}
+@media(max-width:600px){.rp-materials{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rp-material-table table { min-width: 0; width: 100%; }
+@media(max-width:600px){
+  .research-body .rp-material-table :is(td,th){padding:.4rem .22rem;font-size:.84rem}
+  .rp-material-table th{white-space:normal;line-height:1.3}
+}
+
+.rp-stage-title { font-weight: 700; color: #24483d; }
+.rp-panel[hidden] { display: none; }
+@media (max-width:520px) { .rp-steps li { font-size:.86rem; } }

@@ -260,3 +260,55 @@
   .rf-life .life-entry { display: grid; }
   .rf-life .life-entry a { justify-content: flex-start; }
 }
+
+/* The resident list uses one table layout at every viewport width. */
+.rf-life-friendship #resident .gift-filter table.compact {
+  display: table;
+  overflow: visible;
+  min-width: 62rem;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+.rf-life-friendship #resident .gift-filter table.compact thead {
+  position: static;
+  width: auto;
+  height: auto;
+  clip-path: none;
+  overflow: visible;
+}
+.rf-life-friendship #resident .gift-filter table.compact tr {
+  display: table-row;
+}
+.rf-life-friendship #resident .gift-filter table.compact :is(th, td) {
+  display: table-cell;
+  min-width: 0;
+  padding: .5rem .7rem;
+  border-block-end: 1px solid var(--line);
+  vertical-align: top;
+}
+.rf-life-friendship #resident .gift-filter table.compact td::before {
+  content: none;
+}
+.rf-life-friendship #resident .gift-filter table.compact thead th:nth-child(1) { width: 8.5rem; }
+.rf-life-friendship #resident .gift-filter table.compact thead th:nth-child(2) { width: 10rem; }
+.rf-life-friendship #resident .gift-filter table.compact thead th:nth-child(3) { width: 9rem; }
+.rf-life-friendship #resident .gift-filter table.compact thead th:nth-child(4) { width: 7.5rem; }
+.rf-life-friendship #resident .gift-filter table.compact thead th:nth-child(5) { width: 9rem; }
+.rf-life-friendship #resident .gift-filter table.compact thead th:nth-child(6) { width: 18rem; }
+
+.rf-life-friendship #resident .gift-filter table.compact th:first-child {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+  background: var(--paper);
+  box-shadow: 1px 0 var(--line);
+  white-space: nowrap;
+}
+.rf-life-friendship #resident .gift-filter table.compact thead th:first-child {
+  background: var(--soft);
+}
+.rf-life-friendship #resident .gift-filter table.compact .chip {
+  max-width: 100%;
+  white-space: normal;
+}

@@ -14,6 +14,8 @@ https://j13343sh.github.io/Rune-Factory-Inheritance-Research/guides/dummy-method
 https://j13343sh.github.io/Rune-Factory-Inheritance-Research/guides/equipment-inheritance-guide.html
 https://j13343sh.github.io/Rune-Factory-Inheritance-Research/guides/friendship-rf4sp.html
 https://j13343sh.github.io/Rune-Factory-Inheritance-Research/guides/friendship-rf5.html
+https://j13343sh.github.io/Rune-Factory-Inheritance-Research/guides/rf4sp-expansion.html
+https://j13343sh.github.io/Rune-Factory-Inheritance-Research/guides/rf5-expansion.html
 https://j13343sh.github.io/Rune-Factory-Inheritance-Research/guides/inheritance-basics.html
 https://j13343sh.github.io/Rune-Factory-Inheritance-Research/guides/inheritance-designer.html
 https://j13343sh.github.io/Rune-Factory-Inheritance-Research/guides/material-levels.html

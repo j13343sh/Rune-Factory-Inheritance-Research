@@ -104,3 +104,39 @@
 .fix-procure li{display:grid;justify-items:center;align-content:start;gap:.22rem;position:relative;margin:0!important;padding:.5rem .25rem;color:#24483d;font-size:.84rem;text-align:center;line-height:1.45}
 .fix-procure li:not(:last-child)::after{content:'→';position:absolute;right:-.35em;top:.58rem;color:#756138}
 @media(max-width:480px){.fix-goals .fix-quick{grid-template-columns:1fr}}
+
+/* FIX02: side-by-side charge characteristics; stack at handset widths. */
+.rp-charge {
+  margin: 1.15rem 0;
+  padding: clamp(.8rem, 3vw, 1.25rem);
+  border: 1px solid #d7d9c8;
+  border-radius: .55rem;
+  background: #f7f6ee;
+}
+.rp-charge > figcaption { color: #24483d; font-weight: 700; }
+.rp-charge-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .8rem;
+  margin: .65rem 0;
+}
+.rp-charge-mode { display: flex; flex-direction: column; }
+.rp-charge-mode > svg {
+  display: block;
+  width: 100%;
+  height: clamp(94px, 22vw, 144px);
+}
+.rp-charge-mode h3 { margin: .3rem 0; font-size: 1rem; }
+.rp-charge-mode h3 small { display: block; font-weight: 400; color: #4b6055; }
+.rp-charge-mode ul { margin: .4rem 0 .7rem; padding-inline-start: 1.2rem; }
+.rp-charge-mode .rp-charge-use {
+  margin: auto 0 0;
+  border-top: 1px solid #c9d2c8;
+  padding-top: .35rem;
+  color: #24483d;
+  font-weight: 700;
+}
+.rp-charge .rp-charge-note { margin: .6rem 0 0; font-size: .86rem; }
+@media (max-width: 520px) {
+  .rp-charge-grid { grid-template-columns: 1fr; gap: 1rem; }
+}

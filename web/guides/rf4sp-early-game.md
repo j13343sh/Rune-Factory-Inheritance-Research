@@ -4,7 +4,6 @@ slug: rf4sp-early-game
 title: 序盤攻略｜おすすめ装備と黒曜館攻略
 kind: 実用攻略
 lang: ja
-lead: 水の遺跡ではビッグマッシュ、黒曜館では家具投げと銅の防具、ヨクミール洞窟では虫の皮による毒対策を使います。
 seo_title: 【ルーンファクトリー4SP】序盤攻略｜おすすめ装備・黒曜館攻略・中盤以降の進め方
 guide_intro_from_summary: true
 compact_toc: true

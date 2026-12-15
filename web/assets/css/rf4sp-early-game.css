@@ -1,0 +1,83 @@
+.early-toc {padding:10px 0;margin:20px 0 24px}
+.early-toc summary {cursor:pointer;font-weight:700;color:#21463a}
+.early-toc summary:focus-visible,.early-route a:focus-visible {outline:2px solid #356654;outline-offset:4px}
+.early-toc ol {margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:5px 14px}
+.early-toc li + li {margin-top:0}
+.early-route {border:1px solid #c8d5ce;border-radius:10px;background:#f4f7f3;padding:16px;margin:18px 0 24px;color:#204136}
+.early-route h3 {font-size:1.13rem;margin:0 0 14px}
+.early-route .flow {display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.1fr) auto minmax(0,1fr);align-items:center;gap:9px}
+.early-route .route-node {padding:10px 12px;border-radius:7px;background:#fff;border:1px solid #ced9d1}
+.early-route .route-choices {display:grid;gap:7px}
+.early-route .route-branch {background:#f4efdf;border-color:#dcd2b8}
+.early-route .route-arrow {font-weight:700;color:#536e63;text-align:center}
+.early-route .route-cave {margin:10px 0 0;font-size:.9rem}
+.early-route a {color:inherit;font-weight:700}
+.early-armour-caption {font-weight:700;margin-bottom:6px}
+.early-steps {list-style:none;counter-reset:early-step;display:grid;gap:8px;padding:0}
+.early-steps li {counter-increment:early-step;padding:9px 10px 9px 43px;background:#f5f6ef;border:1px solid #d5ded3;border-radius:6px;position:relative;margin:0}
+.early-steps li::before {content:counter(early-step);position:absolute;top:10px;left:10px;border-radius:50%;background:#2b5042;color:white;width:24px;height:24px;font:bold 14px/24px system-ui;text-align:center}
+.early-steps strong {display:block;color:#21463a}
+.early-methods dt {font-weight:700;color:#21463a}
+.early-methods dd {margin:0 0 11px}
+.research-body :is(h2,h3,h4)[id] {scroll-margin-top:24px}
+@media(max-width:650px) {
+ .early-route {padding:12px}
+ .early-route .flow {grid-template-columns:minmax(0,1fr)}
+ .early-route .route-arrow {line-height:1.1}
+ .early-route .route-arrow span {display:inline-block;transform:rotate(90deg)}
+ .early-copper {table-layout:fixed}
+ .early-copper :is(th,td) {padding:7px 5px;line-height:1.45;font-size:13px}
+ .early-copper th:nth-child(1){width:22%}
+ .early-copper th:nth-child(2){width:19%}
+ .early-copper th:nth-child(3){width:23%}
+ .early-copper th:nth-child(4){width:36%}
+ .early-copper td:nth-child(2){white-space:nowrap}
+}
+.early-route .route-main {border-left:3px solid #4b786b}
+.early-route .route-branch {border:1px dashed #a46e55;border-left:3px solid #963e28;background:#fbefe7}
+.route-type,.detour-type,.boss-type {display:block;font:bold .76rem/1.5 system-ui,sans-serif;letter-spacing:.045em}
+.route-type {margin-bottom:4px;color:#225749}
+.route-branch .route-type,.detour-type {color:#8c3925}
+.early-detour,.early-boss {margin:26px 0;padding:16px;border:1px solid;border-radius:10px}
+.early-detour {border-color:#d5b3a2;border-left:4px solid #9b4029;background:#fff9f3}
+.early-boss {border-color:#bacfc5;border-left:4px solid #386a5b;background:#f1f7f3}
+.research-body :is(.detour-type,.boss-type) {margin:0 0 5px}
+.early-detour h3,.early-boss h3 {margin-top:0}
+.boss-type {color:#225749}
+.detour-summary {display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:10px}
+.detour-danger,.detour-reward {border:1px solid #d5b3a2;border-radius:8px;padding:10px 12px}
+.detour-danger {background:#f9e9df;color:#742c1a}
+.early-detour .detour-danger p {margin:.3em 0 0}
+.detour-reward {background:#fff;color:#51432d}
+.detour-reward dl {display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:5px 0 0}
+.detour-reward dl div {border-left:2px solid #baa073;padding-left:9px}
+.detour-reward dt {font-size:.8rem}
+.detour-reward dd {margin:0;font:750 1.38rem/1.15 system-ui,sans-serif}
+.method-icon {display:inline-grid;place-items:center;width:1.55em;height:1.55em;border-radius:50%;margin-right:.35em;background:#e6efe9;color:#204a3f;font-weight:800}
+.item-methods .method-icon {background:#f3e0d4;color:#742c1a}
+.boss-methods {list-style:none;display:flex;gap:6px 14px;flex-wrap:wrap;padding:0}
+.boss-methods li {margin:0;white-space:normal}
+.steps-note {font-size:.88rem;color:#5d4c42}
+.early-steps {gap:17px;margin-bottom:16px}
+.early-steps li {background:#fff;border-color:#ddc8bc}
+.early-steps li:not(:last-child)::after {content:'↓';position:absolute;left:17px;bottom:-19px;color:#8c3925}
+.step-marker {display:inline-block;font:bold .72rem/1.35 system-ui,sans-serif;background:#f4e5d7;color:#703621;border-radius:4px;padding:2px 6px;margin-bottom:3px}
+@media(max-width:650px) {
+ .early-detour,.early-boss {padding:11px}
+ .detour-summary {grid-template-columns:1fr}
+}
+.early-stat {display:inline-block;vertical-align:baseline;border:1px solid #a9c4b6;border-radius:4px;padding:1px 6px;margin-inline-end:.25em;color:#20483b;background:#edf5ef;font:bold .81em/1.5 system-ui,sans-serif;white-space:nowrap}
+.early-advance {margin:22px 0 27px}
+.early-foot-stats {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:0;margin:10px 0 14px}
+.early-foot-stats div {border:1px solid #c6d6ce;border-radius:7px;padding:8px 10px;background:#fbfcf8}
+.early-foot-stats .early-foot-primary {border-left:3px solid #386a5b;background:#edf5ef}
+.early-foot-stats dt {font:bold .8rem/1.25 system-ui,sans-serif;color:#294739}
+.early-foot-stats dd {margin:3px 0 0;font:750 1.35rem/1.25 system-ui,sans-serif;color:#1f4538}
+.early-punch-route {list-style:none;counter-reset:punch-route;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:0;margin:12px 0}
+.early-punch-route li {counter-increment:punch-route;position:relative;padding:9px;border:1px solid #c5d4c9;background:#f4f7f1;border-radius:6px;margin:0;line-height:1.45}
+.early-punch-route li::before {content:counter(punch-route);display:block;color:#356654;font:bold .82rem system-ui,sans-serif;margin-bottom:4px}
+.early-route-note {background:#f6f3e8;border-left:3px solid #a18758;padding:8px 12px;margin:12px 0}
+.research-body .early-route-note p {margin:0}
+@media(max-width:650px) {
+ .early-foot-stats,.early-punch-route {grid-template-columns:repeat(2,minmax(0,1fr))}
+}

@@ -884,7 +884,7 @@
   public: true
   category: advanced
 - slug: rf4sp-early-game
-  title: RF4SP 水の遺跡から黒曜館までの序盤攻略
+  title: 序盤攻略｜おすすめ装備と黒曜館攻略
   section: other
   related:
   - rf4sp-skill-training
@@ -893,10 +893,23 @@
   works:
   - RF4SP
   status: candidate
-  summary: ビッグマッシュに騎乗し、黒曜館は家具投げと銅の防具、洞窟は毒耐性で対策します。
-  scope: RF4SPの序盤・中盤の実践例です。
+  summary: 序盤のおすすめ武器・防具、黒曜館のマリネッタ攻略、ラメラーベストの先取り方法を解説。中盤以降のレベル上げや仲間モンスターの育成、第2部のボス攻略、終盤に向けた装備強化までサポートします。
+  scope: RF4SPの序盤を中心に、第2部攻略と第3部の装備準備も扱います。
   public: true
   category: advanced
+  outline:
+  - id: 序盤は仲間とスキルを先に育てる
+    title: 序盤の育成
+  - id: 水の遺跡はビッグマッシュに乗って進む
+    title: 水の遺跡
+  - id: 黒曜館のマリネッタには家具を投げる
+    title: 黒曜館
+  - id: 黒曜館攻略前にラメラーベストを拾う
+    title: ラメラーベスト
+  - id: ヨクミール洞窟は虫の皮で毒を対策する
+    title: ヨクミール洞窟
+  - id: 終盤に向けて更新する
+    title: 中盤から終盤の装備
 - slug: rf4sp-skill-training
   reading_order: 150
   reading_group: design

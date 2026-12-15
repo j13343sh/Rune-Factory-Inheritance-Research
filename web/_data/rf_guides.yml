@@ -914,6 +914,31 @@
   scope: 主にRF4SPを扱い、アクセサリー合成でのRF5との差も説明します。
   public: true
   category: advanced
+  outline:
+  - id: 入手前は素材を貯め入手後にまとめて作る
+    title: 入手前は素材を貯め、入手後にまとめて作る
+    level: H2
+  - id: ハートのペンダントまでの依頼順
+    title: ハートのペンダントまでの依頼順
+    level: H2
+  - id: 無料入浴を製作と同じ日に使う
+    title: 無料入浴を製作と同じ日に使う
+    level: H2
+  - id: 鍛冶と細工は実用品から育てる
+    title: 鍛冶と細工は実用品から育てる
+    level: H2
+  - id: 料理と食事成長を並行する
+    title: 料理と食事成長を並行する
+    level: H2
+  - id: 調合は回復品とヘビースパイスを作る
+    title: 調合は回復品とヘビースパイスを作る
+    level: H2
+  - id: 6種の武器はベッドで練習する
+    title: 6種の武器はベッドで練習する
+    level: H2
+  - id: オトメロンが揃う前はカボチャでルーンを拾う
+    title: オトメロンが揃う前はカボチャでルーンを拾う
+    level: H2
 
 - slug: rf5-recommended-shoes
   reading_order: 20

@@ -3124,8 +3124,8 @@ input {
 .brand-home .brand-crest {
   display: block;
   flex: none;
-  width: 46px;
-  height: 46px;
+  width: 56px;
+  height: 56px;
   border-radius: 1px;
 }
 .rf341-head .brand-home .brand-title {
@@ -3148,18 +3148,16 @@ input {
 }
 @media (max-width: 520px) {
   .site-head .brand-home { gap: .45rem; }
-  .brand-home .brand-crest { width: 40px; height: 40px; }
-  .rf-en-head .masthead { gap: .35rem .85rem; flex-wrap: wrap; }
+  .brand-home .brand-crest { width: 44px; height: 44px; }
+  .rf-en-head .masthead { gap: .35rem calc(.85rem - 4px); flex-wrap: wrap; }
   .rf-en-head .brand-home .brand-title { font-size: clamp(.97rem, 4.2vw, 1.15rem); }
   .rf-en-head nav > a { min-height: 44px; display: inline-flex; align-items: center; }
 }
 
-.brand-home .brand-crest-picture {
-  display: contents;
+.rf341-head .brand-home .brand-sub-unit { white-space: nowrap; }
+@media (min-width: 521px) and (max-width: 1100px) {
+  .brand-home .brand-crest { width: 48px; height: 48px; }
 }
-@media (max-width: 560px) {
-  .rf341-head .brand-home .brand-sub-unit { white-space: nowrap; }
-}
-@media (max-width: 500px) {
-  .site-head .brand-home .brand-crest { width: 44px; height: 44px; }
+@media (min-width: 1101px) {
+  .rf341-head .brand-home { flex-basis: 252px; }
 }

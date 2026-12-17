@@ -852,6 +852,45 @@
     level: L2 条件・実践
   public: true
   category: advanced
+- slug: rf4sp-sharance
+  title: シアレンスの迷宮攻略・周回ガイド
+  section: other
+  related:
+  - rune-prana
+  - rf4sp-absorption-brooch
+  - equipment-inheritance-guide
+  works:
+  - RF4SP
+  status: candidate
+  summary: 手持ちの装備で挑むシアレンスの迷宮攻略から、上級レシピパンや竜素材の収集、周回用の靴・アクセサリー製作まで解説。耐性強化や武器更新など、目的に合わせた装備設計も紹介します。
+  scope: RF4SPの攻略実践例と装備設計を扱います。
+  outline:
+  - id: first
+    title: 手持ち装備で初回攻略
+    level: L2 条件・実践
+  - id: staff
+    title: 竜骨チャージ杖
+    level: L2 条件・実践
+  - id: loot
+    title: 上級レシピパンと素材
+    level: L2 条件・実践
+  - id: boss
+    title: ボス戦と撃破後の切替
+    level: L2 条件・実践
+  - id: accessory
+    title: 周回アクセサリー
+    level: L2 条件・実践
+  - id: boots
+    title: 靴の継承と更新
+    level: L2 条件・実践
+  - id: resist
+    title: 三つの攻略型と強化枠
+    level: L2 条件・実践
+  - id: upgrade
+    title: 武器更新と集中レベル上げ
+    level: L2 条件・実践
+  public: true
+  category: advanced
 - slug: rf5-spring-story-clear
   title: RF5 春の本編攻略
   section: other

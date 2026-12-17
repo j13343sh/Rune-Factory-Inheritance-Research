@@ -3153,3 +3153,13 @@ input {
   .rf-en-head .brand-home .brand-title { font-size: clamp(.97rem, 4.2vw, 1.15rem); }
   .rf-en-head nav > a { min-height: 44px; display: inline-flex; align-items: center; }
 }
+
+.brand-home .brand-crest-picture {
+  display: contents;
+}
+@media (max-width: 560px) {
+  .rf341-head .brand-home .brand-sub-unit { white-space: nowrap; }
+}
+@media (max-width: 500px) {
+  .site-head .brand-home .brand-crest { width: 44px; height: 44px; }
+}

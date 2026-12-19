@@ -20,7 +20,7 @@
 
 ![候補数モデルの概要](images/candidate-count-model/candidate-count-model-overview-jp.png)
 
-本研究はゲーム内での反復検証と統計的な分析に基づきます。装備本体候補化、内部アレンジ参照、第一同カテゴリ内部アレンジ参照は観測された挙動として扱い、候補プールへ至る未確認の内部処理は断定しません。「第一」は投入順と結果の対応を指し、内部で先頭から走査する仕組みが確認されたという意味ではありません。
+公開する実機観測の結果は、ゲーム内の反復試行と統計分析に基づきます。数理モデルは仮定と適用範囲を示し、参照情報は独立に確認した結果と区別します。装備本体候補化、内部アレンジ参照、第一同カテゴリ内部アレンジ参照は観測された挙動として扱い、候補プールへ至る未確認の内部処理は断定しません。「第一」は投入順と結果の対応を指し、内部で先頭から走査する仕組みが確認されたという意味ではありません。
 
 またサブコンテンツとして好感度戦略なども公開しています。
 
@@ -43,9 +43,7 @@ Rather than relying on repeated trial and error, I wanted to understand why some
 
 This repository documents the observations, models, and experiments that eventually led to the Candidate Count Model.
 
-This archive is based entirely on in-game observation, repeated experimentation, and statistical analysis.
-
-No reverse engineering, decompilation, or extracted game source code is used.
+The gameplay findings published here are based on repeated in-game observations and statistical analysis. We state the assumptions and scope of our models and distinguish reference material from independently verified findings.
 
 In the future, I intend to accumulate insights regarding **Rune Factory 6** as well.
 

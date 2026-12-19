@@ -133,17 +133,9 @@ The mathematical example therefore suggests a possible direction for candidate d
 
 ##### Application Conditions: RF4SP
 
-The same candidate-design idea may also be considered for RF4SP.
+The same candidate-design idea may also be considered for RF4SP. Published in-game observations show that materials can differ in their displayed positions and that candidates can drop out when more than three are eligible. Display order and candidate retention are separate questions, and the underlying selection mechanism remains uncertain.
 
-However, existing RF4SP research reports Item-ID-dependent selection behavior and a weighted sequential-selection model.
-
-Consequently, the uniform 50% result must not be transferred directly to RF4SP.
-
-Even if two same-type candidates remain separately represented, the actual probability of obtaining the desired combination may depend on their selection weights and on the weights of the other candidates.
-
-For RF4SP, the relevant question is whether the same-type configuration increases the probability of the desired outcome under the applicable weighted-selection model.
-
-No general improvement factor is established by the present mathematical example.
+The uniform 50% result therefore cannot be applied directly to RF4SP. The same-type configuration would need to be tested in RF4SP under its own crafting conditions, with candidate generation and retention checked separately. The mathematical example does not establish an improvement factor for gameplay.
 
 ##### Evidence Boundary
 

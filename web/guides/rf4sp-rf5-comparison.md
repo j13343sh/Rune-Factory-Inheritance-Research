@@ -48,7 +48,7 @@ seo_description: RF4SPとRF5の装備継承を実機観測と研究モデルか�
 - [装備本体候補化：別の観測](https://github.com/j13343sh/Rune-Factory-Inheritance-Research/blob/main/articles/Self-Contamination.md)
 - [メッシライト継承：検証結果](https://github.com/j13343sh/Rune-Factory-Inheritance-Research/blob/main/articles/Messhilite-Inheritance.md)
 
-Item-IDのアルゴリズム詳細は、この解説の対象外です。既存の解析報告を、このWeb実装によって独立確認済みへ昇格させてはいません。
+公開実測で観測した候補の残り方や並び順は、作品ごとの条件とともに読みます。観測結果だけでは、内部の候補選択や並び順を決める仕組みは確定できません。
 
 ## 作品ごとの定量資料
 

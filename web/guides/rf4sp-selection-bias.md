@@ -31,16 +31,14 @@ lead: 3候補200試行で素材が並ぶ位置を、候補超過時の脱落と�
 
 別Scoutではカブの種は0/10落選、最終表示は先頭8・中段1・末尾1でした。重複カブが内部で独立した3候補か未確認なので、「4候補なら25%脱落」との比較だけで素材固有weightを認定しません。
 
-## 前向き追試を合算しない
+## 順列と候補の残りやすさ {#前向き追試を合算しない}
 
-Set16追試はカブの種がID-936鉱石に先行する回数を30回固定で調べた記録です。今回の再集計は15/30。固定仮説753/(753+936)に対する片側正確二項検定はp≈0.338。発見時10/10を主検定へ合算しません。鉱石の実名称と外部解析IDの照合は留保されており、単純IDモデルの証明には使いません。
-
-{% include rf/evidence.html type="仮説" text="順列上の優先性と候補の残りやすさが共通因子を持つ可能性は残ります。両者が同じ機構、またはItem-IDだけで決まるという結論ではありません。" %}
+{% include rf/evidence.html type="仮説" text="順列上の優先性と候補の残りやすさが共通因子を持つ可能性は残ります。両者が同じ機構で決まるかは未確定です。" %}
 
 
 ## 出典と確認範囲
 
-[順列問題](https://drive.google.com/open?id=1KucWcKHIqo4aOHEJfiwrLzMMErmAaLhZ3DrtA1rTyW4)、[カブの種落選率](https://drive.google.com/open?id=1p_o9cy6ZBqfkXApL7XhmyFUhhVedUuBcRPYmxcAm3LQ)、[Set16前向き追試](https://drive.google.com/open?id=1kxeMXmXnmwOyTsZrJwG3zq8XvDtqO6uSJI4ickLsWF0)。追加実機試行なし。
+[順列問題](https://drive.google.com/open?id=1KucWcKHIqo4aOHEJfiwrLzMMErmAaLhZ3DrtA1rTyW4)、[カブの種落選率](https://drive.google.com/open?id=1p_o9cy6ZBqfkXApL7XhmyFUhhVedUuBcRPYmxcAm3LQ)。追加実機試行なし。
 
 ## 追加の4候補から3候補を選ぶ検証
 

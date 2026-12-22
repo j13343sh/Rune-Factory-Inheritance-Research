@@ -1,6 +1,6 @@
 {% capture share_visible %}{% include rf/public-page.html item=page %}{% endcapture %}
 {% if share_visible == 'true' %}
-{% assign share_title = page.seo_title | default: page.title | default: site.title %}
+{% assign share_title = page.share_title | default: page.seo_title | default: page.title | default: site.title %}
 {% if current and current.works %}
   {% assign share_works = current.works | join: '・' %}
   {% unless share_title contains 'RF' or share_title contains 'ルーンファクトリー' %}

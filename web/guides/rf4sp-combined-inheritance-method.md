@@ -7,6 +7,9 @@ lead: 同じゴーストブーツを二つの製作経路で作り、候補脱�
 kind: 装備継承
 lang: ja
 permalink: /guides/rf4sp-combined-inheritance-method.html
+seo_title: RF4SP ゴーストブーツの作り方を比較｜クッション・シャッフル複合製法
+share_title: "クッション・シャッフル複合製法"
+seo_description: 同じゴーストブーツを作る二つの道筋。どの工程で候補が脱落し得るのか、素材の投入順と中継装備に注目して比べます。
 ---
 
 ## ルンファク4SPで目的の特殊能力を確定継承する

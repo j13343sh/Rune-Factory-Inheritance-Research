@@ -6,9 +6,11 @@ description: 住民別の大好物・好物・日課用プレゼントを検索�
 kind: 攻略
 lang: ja
 lead: 住民別の早見表で贈る品と配布先を確認できます。一日分の必要材料数を目安に、共有材料・まとめ料理・調達先を組み合わせて、毎日の準備と配布の手間を抑えましょう。
-seo_title: 【ルーンファクトリー5】効率的な好感度の上げ方｜住民別プレゼント
 life_work: rf5
 life_view: friendship
+seo_title: ルーンファクトリー5 好物・大好物一覧｜住民別プレゼント検索
+share_title: "【ルーンファクトリー5】効率的な好感度の上げ方｜住民別プレゼント"
+seo_description: 住民名から好物を、手持ちの品から贈る相手を検索。好感度を効率よく上げるために、毎日のプレゼントと必要な料理・材料・購入予算をまとめて確認できます。
 ---
 
 <div class="rf-life rf-life-friendship" data-work="{{ page.life_work }}">

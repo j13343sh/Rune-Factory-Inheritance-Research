@@ -4,9 +4,11 @@ slug: rf4sp-early-game
 title: 序盤攻略｜おすすめ装備と黒曜館攻略
 kind: 実用攻略
 lang: ja
-seo_title: 【ルーンファクトリー4SP】序盤攻略｜おすすめ装備・黒曜館攻略・中盤以降の進め方
 guide_intro_from_summary: true
 compact_toc: true
+seo_title: ルーンファクトリー4SP 序盤攻略｜黒曜館で苦戦したら揃えたい装備
+share_title: "【ルーンファクトリー4SP】序盤攻略｜おすすめ装備・黒曜館攻略・中盤以降の進め方"
+seo_description: 黒曜館の敵が強いときの武器・防具とマリネッタ対策を紹介。序盤の育成から、ラメラーベストを先に取りに行く任意のルートまで。
 ---
 
 <h2 id="序盤は仲間とスキルを先に育てる">序盤は仲間とスキルを先に育てる</h2>

@@ -8,6 +8,9 @@ lang: ja
 lead: 解放済みの段階にチェックを入れて、次の拡張に必要な資源を確認できます。
 life_work: rf5
 life_view: expansion
+seo_title: ルーンファクトリー5 施設拡張の必要資材計算機｜木材・石材と費用
+share_title: "RF5｜開発・施設拡張"
+seo_description: 拡張済みの段階を選ぶと、これから必要な木材・石材・資金・ポイントを集計できます。次の拡張に向けた資材集めに。
 ---
 
 <div class="rf-life rf-life-expansion" data-work="{{ page.life_work }}">

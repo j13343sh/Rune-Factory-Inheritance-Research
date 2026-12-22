@@ -15,7 +15,7 @@
 %}
 {%- if page.guide_intro_from_summary %}
   {%- assign seo_guide = site.data.rf_guides | where: 'slug', page.slug | first %}
-  {%- assign seo_description = seo_guide.summary | default: seo_description %}
+  {%- assign seo_description = page.seo_description | default: seo_guide.summary | default: seo_description %}
 {%- endif %}
 {% assign seo_url = page.url | replace: 'index.html', '' | absolute_url %}
 <title>{{ seo_document_title | escape }}</title>

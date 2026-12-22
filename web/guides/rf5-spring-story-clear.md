@@ -49,6 +49,14 @@ lead: 序盤に採掘・鍛冶の土台を作り、進行が止まる日に準�
 
 ## 好感度上げと同じ日に進める
 
-朝は署内や町の聞き込みを進めるついでに贈り物を渡し、通過しない住民はダンジョンへ向かう前に回ります。序盤はプリシラの薬草のような安く揃う品を常備し、料理設備が揃ってから好物の種類を増やします。実践でも高価な大好物の量産は設備が揃ってから始めています。[RF5の日課の組み方](friendship-rf5.html)と[店舗陳列確率計算機](shop-inventory-calculator.html)も素材確保に使えます。
+朝は署内や町の聞き込みを進めるついでに贈り物を渡し、通過しない住民はダンジョンへ向かう前に回ります。序盤はプリシラの薬草のような安く揃う品を常備し、料理設備が揃ってから好物の種類を増やします。実践でも高価な大好物の量産は設備が揃ってから始めています。素材の買い置きには[店舗陳列確率計算機](shop-inventory-calculator.html)も使えます。
 
 本編を終えたら、[リグバースの迷宮で14階を折り返す攻略](rf5-rigbarth-maze.html)へ進みます。
+
+<aside class="rf-discovery" aria-labelledby="discovery-title">
+  <span>もうひとつの発見</span>
+  <h2 id="discovery-title">世界を救う途中で、贈り物を。</h2>
+  <p>物語を急いで進めている日も、町にはいつもの住民がいます。</p>
+  <p>春27日、本編クリア。その間も、住民へのプレゼントを続けていました。</p>
+  <a href="friendship-rf5.html"><span class="rf-phrase">冒険と一緒に続ける、</span><span class="rf-phrase">毎日の贈り物<span aria-hidden="true"> →</span></span></a>
+</aside>

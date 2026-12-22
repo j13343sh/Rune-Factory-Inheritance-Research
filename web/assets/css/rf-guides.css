@@ -3161,3 +3161,73 @@ input {
 @media (min-width: 1101px) {
   .rf341-head .brand-home { flex-basis: 252px; }
 }
+
+/* Selected guide endings and the RF4SP crafting example */
+.research-body .rf-discovery,
+.research-body .rf-aim {
+  margin-block: 2.5rem 1.5rem;
+  padding: 1.4rem clamp(.25rem, 3vw, 2rem);
+  border-block: 1px solid var(--gold);
+  line-break: strict;
+  text-wrap: pretty;
+}
+.research-body .rf-discovery > span {
+  display: flex;
+  align-items: center;
+  gap: .7em;
+  color: var(--forest);
+  font-size: .86rem;
+  letter-spacing: .16em;
+}
+.rf-discovery > span::before {
+  content: "";
+  width: .56em;
+  height: .56em;
+  border: 1px solid var(--gold);
+  transform: rotate(45deg);
+}
+.research-body .rf-discovery h2,
+.research-body .rf-aim > strong {
+  display: block;
+  padding: 0;
+  border: 0;
+  margin: .55em 0;
+  background: none;
+  font: 700 clamp(1.16rem, 2.7vw, 1.55rem)/1.55 "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif CJK JP", serif;
+  color: var(--forest);
+  text-wrap: balance;
+}
+.research-body .rf-discovery p { margin: .45em 0; }
+.research-body .rf-discovery > a,
+.research-body .rf-aim a {
+  display: inline-block;
+  max-width: 100%;
+  font-weight: 650;
+  text-underline-offset: .27em;
+  text-decoration-color: var(--gold);
+  text-wrap: balance;
+}
+.rf-discovery > a { margin-top: .65rem; }
+.rf-discovery > a span[aria-hidden] { white-space: nowrap; }
+.research-body .rf-aim { margin-top: .8rem; padding-block: .8rem 1.2rem; }
+.research-body .rf-aim ul, .rf-aim nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1.5rem;
+  margin: .65rem 0;
+}
+.rf-aim li::marker { color: var(--gold); }
+.rf-life-friendship #buy label,
+.rf-life-friendship #catalog label:has(> #plan-stock),
+.rf-life-friendship label:has(> select.switch) {
+  min-width: 0;
+  max-width: 100%;
+  margin-inline-end: 0;
+}
+.rf-discovery .rf-phrase { display: inline-block; max-width: 100%; }
+.rf-aim ul { list-style-position: inside; padding-inline-start: 0; }
+@media (max-width: 460px) {
+  .research-body .rf-aim ul { display: grid; gap: .2em; }
+  .research-body .rf-aim p strong { text-wrap: balance; display: block; }
+  .rf-aim p strong + br { display: none; }
+}

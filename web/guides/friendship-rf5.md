@@ -28,3 +28,11 @@ life_view: friendship
 <script type="application/json" data-life-values>{{ site.data.rf_life_friendship[page.life_work] | jsonify }}</script>
 
 </div>
+
+<aside class="rf-discovery" aria-labelledby="discovery-title">
+  <span>もうひとつの発見</span>
+  <h2 id="discovery-title"><span class="rf-phrase">あの人に贈る料理のために、</span><span class="rf-phrase">指輪を作る。</span></h2>
+  <p>毎日のお菓子作りに、牛乳が足りなくなったら。</p>
+  <p>牧場を広げるほかに、狩りに出るときの装備を見直すという選択肢もあります。</p>
+  <a href="rf5-recommended-accessories.html#-アイテム収集">贈り物を支える、素材収集の装備<span aria-hidden="true"> →</span></a>
+</aside>

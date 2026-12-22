@@ -65,3 +65,11 @@ seo_description: RF5の靴を用途別に比較。外見、性能継承元、ア
 - [クッション製法の成立条件](cushion-method.html)
 - [リグバースの迷宮攻略](rf5-rigbarth-maze.html)
 - [用途別アクセサリー8選](rf5-recommended-accessories.html)
+
+<aside class="rf-discovery" aria-labelledby="discovery-title">
+  <span>もうひとつの発見</span>
+  <h2 id="discovery-title">畑の一マスは、意外と小さい。</h2>
+  <p>ダンジョンを駆け抜けるときには頼もしかった靴の速さ。畑に戻ると、ほんの少しだけ動きたいことがあります。</p>
+  <p>一方で、タリスマンのマヒ反転でもっと速く移動するために、あえてマヒ耐性を上げない装備もあります。</p>
+  <a href="talisman-selective-resistance.html">速さと、小回りと、タリスマンの話<span aria-hidden="true"> →</span></a>
+</aside>

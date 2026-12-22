@@ -107,3 +107,11 @@ RF5既存原表は「物体X・無力のリンゴ2個・カブの種」の4候�
 - [RF5物体X検証原表](https://docs.google.com/spreadsheets/d/1bPw-kEs3GblnTq_TKuoXt9jzQarqGR9ihQodK-nRDrs/edit)：データA2:H61と集計の条件説明。比較条件の確認に使用。
 
 追加実機試験なし。公開する結論は観測された入出力とその集計の範囲に限定します。
+
+<aside class="rf-discovery" aria-labelledby="discovery-title">
+  <span>もうひとつの発見</span>
+  <h2 id="discovery-title">油をもう一つ、加えますか？</h2>
+  <p>物体Xと油。油をもう一つ加えれば、火にもっと強くなるでしょうか。</p>
+  <p>RF4SPで火を吸収するルビーブローチを作るとき、あなたなら油をいくつ使いますか？</p>
+  <a href="rf4sp-absorption-brooch.html#rf4sp-属性吸収ブローチ">物体Xと油で、火を味方にする<span aria-hidden="true"> →</span></a>
+</aside>

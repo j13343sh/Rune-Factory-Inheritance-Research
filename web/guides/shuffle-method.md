@@ -16,14 +16,14 @@ seo_description: RF4SP・RF5で使えるシャッフル製法。不要な抽選�
 
 シャッフル製法はRF4SP・RF5で使えます。以下の画像と投入順の比較はRF5の実機例です。RF4SPでは[育成用アクセサリーの実践例](rf4sp-skill-training.html#ペンダントとマフラーの効果を一つにまとめる)があります。
 
-問題です。この2つのアレンジのうち、リセマラが必要になるのはどちらでしょうか？
+同じ装備を、違う順番で入れました。欲しい組み合わせを作るために、やり直しが必要になる可能性があるのは、どちらでしょうか？
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1rem">
 <figure style="margin:0"><img src="{{ '/assets/images/shuffle/left.webp' | relative_url }}" alt="RF5 装飾画面。もこもこのマフラー、賢者の証の順に投入" style="width:100%;height:auto" loading="lazy"><figcaption>A（左）：もこもこのマフラー → 賢者の証</figcaption></figure>
 <figure style="margin:0"><img src="{{ '/assets/images/shuffle/right.webp' | relative_url }}" alt="RF5 装飾画面。賢者の証、もこもこのマフラーの順に投入" style="width:100%;height:auto" loading="lazy"><figcaption>B（右）：賢者の証 → もこもこのマフラー</figcaption></figure>
 </div>
 
-<details style="margin:1rem 0"><summary><strong>答えを見る</strong></summary><p><strong>答えはA（左）です。</strong> この実機例では左の順序で抽選に依存する工程が生じ、右の順序ではその工程を回避できました。同じ素材を使っていても、最初に使う装備によってリセットが必要になる条件が変わる場合があります。</p></details>
+<details style="margin:1rem 0"><summary><strong>答えを見る</strong></summary><p><strong>答えはA（左）です。</strong> この実機例では左の順序で抽選に依存する工程が生じ、右の順序ではその工程を回避できました。Aでも初回に狙いどおりになることがあります。</p></details>
 
 この性質を利用して、不要な抽選やリセマラを減らす方法を、本研究では**シャッフル製法**と呼びます。
 
@@ -40,6 +40,8 @@ seo_description: RF4SP・RF5で使えるシャッフル製法。不要な抽選�
 重要なのは、乱数を操作することではなく、不要な抽選条件を減らせる投入順を選ぶことです。[オートアレンジと内部アレンジの基礎](inheritance-basics.html#装備製作を読む順序)も参照してください。
 
 <h2 id="shuffle-steps">シャッフル製法の手順</h2>
+
+順番を替えると、性能継承元も変わります。試す前に、狙う性能をどの装備から引き継ぐか、追加枠が足りるかを確認してください。
 
 <ol class="steps"><li>通常レシピと追加装備を固定する。</li><li>各装備の内部アレンジを事前鑑定して記録する。</li><li>同カテゴリ装備の投入順を調整して製作する。</li><li>完成品を鑑定し、狙う特殊効果も別に確認する。</li></ol>
 

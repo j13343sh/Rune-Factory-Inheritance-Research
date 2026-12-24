@@ -3231,3 +3231,112 @@ input {
   .research-body .rf-aim p strong { text-wrap: balance; display: block; }
   .rf-aim p strong + br { display: none; }
 }
+
+/* English crafting guide */
+html[lang="en"] .iw-step {
+  margin: 3.5rem 0 0;
+  padding-top: 1.15rem;
+  color: #705924;
+  border-top: 1px solid var(--gold);
+  font-size: .81rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+html[lang="en"] .iw-step + h2 { margin-top: .3rem; text-wrap: balance; }
+html[lang="en"] :is(.iw-model,.iw-rates) {
+  margin: 1.5rem 0;
+  padding: clamp(12px,3vw,30px);
+  border-top: 3px solid var(--gold);
+  font-variant-numeric: tabular-nums;
+}
+html[lang="en"] .iw-row {
+  display: grid;
+  grid-template-columns: minmax(200px, 36%) 1fr;
+  align-items: center;
+  gap: .6rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--rule);
+  color: var(--forest);
+}
+html[lang="en"] .iw-model .tokens { gap: .45rem; justify-content: center; }
+html[lang="en"] .iw-model .token {
+  min-height: 2.25rem;
+  min-width: 2.25rem;
+  padding: .25rem .55rem;
+}
+html[lang="en"] .iw-pair {
+  padding: .8rem .45rem;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+}
+html[lang="en"] .iw-model .iw-shoes {
+  background: var(--forest);
+  color: #f7e7b4;
+  border-radius: 2rem;
+  min-width: 4.5rem;
+}
+html[lang="en"] .iw-inside { text-align:center; min-width: 10rem; }
+html[lang="en"] .iw-inside small { display:block; margin-bottom:.3rem; font-size:.84rem; }
+html[lang="en"] .iw-empty { display:block; line-height:2.25rem; font-style:italic; }
+html[lang="en"] .iw-slots .token { background:white; border:1px dashed var(--gold); color:var(--forest); }
+html[lang="en"] :is(.iw-model,.iw-rates) figcaption {
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: left;
+}
+html[lang="en"] .iw-model figcaption { margin-top:1.2rem; }
+html[lang="en"] :is(.iw-model figcaption,.iw-rates figcaption,.iw-close) > strong {
+  display:block;
+  color:var(--forest);
+  font: bold clamp(1.15rem,2vw,1.45rem)/1.35 Georgia,serif;
+  margin-bottom:.5rem;
+}
+html[lang="en"] .iw-rates { --key: 4.6rem; --rate: 4rem; }
+html[lang="en"] .iw-rates .axis {
+  position: relative;
+  height: 1rem;
+  margin:1.5rem var(--rate) .5rem var(--key);
+  padding:0;
+  font-size:.78rem;
+}
+html[lang="en"] .iw-rates .axis span { position:absolute; white-space:nowrap; transform:translateX(-50%); }
+html[lang="en"] .iw-rates .axis span:nth-child(2) { left:25%; }
+html[lang="en"] .iw-rates .axis span:nth-child(3) { left:50%; }
+html[lang="en"] .iw-rates .axis span:nth-child(4) { left:75%; }
+html[lang="en"] .iw-rates .axis span:last-child { left:100%; }
+html[lang="en"] .iw-rates .bar-row {
+  grid-template-columns: var(--key) 1fr var(--rate);
+  gap:0;
+  font-size:.94rem;
+}
+html[lang="en"] .iw-rates .bar-row strong { text-align:right; }
+html[lang="en"] .iw-rates .track { position:relative; height:1.25rem; }
+html[lang="en"] .iw-rates .track::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(to left,#254c3d50 1px,transparent 1px) 0 0/25% 100%;
+}
+html[lang="en"] .iw-rates table { display:table; table-layout:fixed; }
+html[lang="en"] .iw-rates :is(th,td) { padding:.65rem; line-height:1.5; }
+html[lang="en"] .iw-rates :is(td,th:not(:first-child)) { text-align:right; }
+html[lang="en"] .iw-rates p { margin-bottom:0; }
+html[lang="en"] .iw-close { margin:3rem 0; border-top:1px solid var(--gold); padding-top:1.5rem; }
+html[lang="en"] .iw-close p { margin:.5rem 0; }
+@media(max-width:650px) {
+  html[lang="en"] .iw-row { grid-template-columns:1fr; text-align:center; }
+  html[lang="en"] .iw-pair { flex-direction:column; }
+  html[lang="en"] .iw-rates .bar-row { grid-template-columns:1fr 1fr; row-gap:.25rem; }
+  html[lang="en"] .iw-rates .track { grid-column:1/-1; grid-row:2; }
+  html[lang="en"] .iw-rates .axis { margin-inline:0; }
+  html[lang="en"] .iw-rates .axis span:first-child { transform:none; }
+  html[lang="en"] .iw-rates .axis span:last-child { transform:translateX(-100%); }
+  html[lang="en"] .iw-rates :is(th,td) { padding:.55rem .22rem; font-size:.83rem; }
+  html[lang="en"] .iw-rates th:first-child { width:38%; }
+}
+@media(max-width:390px) {
+  html[lang="en"] .iw-rates thead th { font-size:12px; padding-inline:1px; }
+  html[lang="en"] .iw-rates th:nth-child(2) { width:34%; }
+}
